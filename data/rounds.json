@@ -2049,7 +2049,7 @@
           "competition": "Regionalliga Nordost 2026/27"
         },
         {
-          "id": "rl-md18-0c314337cf79",
+          "id": "rl-md18-0f1854efbcd4",
           "date": "2026-11-29",
           "time": "14:00",
           "home": "RSV Eintracht 1949",
@@ -2061,23 +2061,24 @@
           "team_fixture_id": "rl-18"
         },
         {
-          "id": "rl-md18-a0f38ade0eb7",
-          "date": "2026-11-28",
-          "time": "14:00",
-          "home": "1. FC Lok Leipzig",
-          "away": "FSV 63 Luckenwalde",
+          "id": "rl-md18-194efe107ffd",
+          "date": "",
+          "time": "",
+          "home": "VSG Altglienicke",
+          "away": "Erzgebirge Aue",
           "result": null,
           "location": "",
           "matchday": 18,
           "competition": "Regionalliga Nordost 2026/27"
         },
         {
-          "id": "rl-md18-142b93952a28",
+          "id": "rl-md18-a0f38ade0eb7",
           "date": "2026-11-28",
           "time": "14:00",
-          "home": "VSG Altglienicke",
-          "away": "Erzgebirge Aue",
-          "result": null,
+          "home": "1. FC Lok Leipzig",
+          "away": "FSV 63 Luckenwalde",
+          "result": "3:0",
+          "halftime_result": null,
           "location": "",
           "matchday": 18,
           "competition": "Regionalliga Nordost 2026/27"

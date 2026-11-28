@@ -93,13 +93,13 @@
       },
       {
         "team": "1. FC Lok Leipzig",
-        "played": 16,
-        "wins": 6,
+        "played": 17,
+        "wins": 7,
         "draws": 6,
         "losses": 4,
-        "goals": "32:29",
-        "diff": "+3",
-        "points": 24,
+        "goals": "35:29",
+        "diff": "+6",
+        "points": 27,
         "position": 9
       },
       {
@@ -192,12 +192,12 @@
       },
       {
         "team": "FSV 63 Luckenwalde",
-        "played": 17,
+        "played": 18,
         "wins": 2,
         "draws": 2,
-        "losses": 13,
-        "goals": "18:39",
-        "diff": "-21",
+        "losses": 14,
+        "goals": "18:42",
+        "diff": "-24",
         "points": 8,
         "position": 18
       },
