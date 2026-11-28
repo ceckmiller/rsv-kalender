@@ -27,14 +27,25 @@
       },
       {
         "team": "Hallescher FC",
-        "played": 17,
+        "played": 18,
         "wins": 9,
         "draws": 7,
-        "losses": 1,
-        "goals": "26:14",
-        "diff": "+12",
+        "losses": 2,
+        "goals": "26:15",
+        "diff": "+11",
         "points": 34,
         "position": 3
+      },
+      {
+        "team": "Greifswalder FC",
+        "played": 18,
+        "wins": 9,
+        "draws": 5,
+        "losses": 4,
+        "goals": "37:25",
+        "diff": "+12",
+        "points": 32,
+        "position": 4
       },
       {
         "team": "BFC Dynamo",
@@ -45,7 +56,7 @@
         "goals": "25:16",
         "diff": "+9",
         "points": 32,
-        "position": 4
+        "position": 5
       },
       {
         "team": "VSG Altglienicke",
@@ -56,7 +67,7 @@
         "goals": "32:23",
         "diff": "+9",
         "points": 30,
-        "position": 5
+        "position": 6
       },
       {
         "team": "Erzgebirge Aue",
@@ -67,17 +78,6 @@
         "goals": "27:19",
         "diff": "+8",
         "points": 30,
-        "position": 6
-      },
-      {
-        "team": "Greifswalder FC",
-        "played": 17,
-        "wins": 8,
-        "draws": 5,
-        "losses": 4,
-        "goals": "36:25",
-        "diff": "+11",
-        "points": 29,
         "position": 7
       },
       {
@@ -601,28 +601,6 @@
     "rows": [
       {
         "position": 1,
-        "team": "BFC Dynamo U19",
-        "played": 13,
-        "wins": 10,
-        "draws": 3,
-        "losses": 0,
-        "goals": "40:20",
-        "diff": "+20",
-        "points": 33
-      },
-      {
-        "position": 2,
-        "team": "FC Hertha 03 Zehlendorf",
-        "played": 13,
-        "wins": 10,
-        "draws": 1,
-        "losses": 2,
-        "goals": "44:17",
-        "diff": "+27",
-        "points": 31
-      },
-      {
-        "position": 3,
         "team": "Berliner SC",
         "played": 13,
         "wins": 8,
@@ -633,7 +611,7 @@
         "points": 27
       },
       {
-        "position": 4,
+        "position": 2,
         "team": "1. FC Lokomotive Leipzig U19",
         "played": 13,
         "wins": 8,
@@ -644,7 +622,7 @@
         "points": 25
       },
       {
-        "position": 5,
+        "position": 3,
         "team": "Sport-Club Staaken 1919 U19",
         "played": 13,
         "wins": 6,
@@ -655,7 +633,7 @@
         "points": 23
       },
       {
-        "position": 6,
+        "position": 4,
         "team": "FSV Zwickau",
         "played": 13,
         "wins": 5,
@@ -666,7 +644,7 @@
         "points": 20
       },
       {
-        "position": 7,
+        "position": 5,
         "team": "SC Borea Dresden",
         "played": 13,
         "wins": 6,
@@ -677,7 +655,7 @@
         "points": 19
       },
       {
-        "position": 8,
+        "position": 6,
         "team": "Tennis Borussia Berlin U19",
         "played": 13,
         "wins": 6,
@@ -688,7 +666,7 @@
         "points": 18
       },
       {
-        "position": 9,
+        "position": 7,
         "team": "RSV Eintracht 1949 U19",
         "played": 13,
         "wins": 3,
@@ -699,7 +677,7 @@
         "points": 13
       },
       {
-        "position": 10,
+        "position": 8,
         "team": "1. FC Frankfurt /​O.",
         "played": 13,
         "wins": 4,
@@ -710,7 +688,7 @@
         "points": 13
       },
       {
-        "position": 11,
+        "position": 9,
         "team": "Steglitzer FC Stern 1900",
         "played": 13,
         "wins": 2,
@@ -721,7 +699,7 @@
         "points": 9
       },
       {
-        "position": 12,
+        "position": 10,
         "team": "FC Viktoria 1889 Berlin U19",
         "played": 13,
         "wins": 3,
@@ -732,7 +710,7 @@
         "points": 9
       },
       {
-        "position": 13,
+        "position": 11,
         "team": "FC Mecklenburg Schwerin U19",
         "played": 13,
         "wins": 2,
@@ -743,7 +721,7 @@
         "points": 9
       },
       {
-        "position": 14,
+        "position": 12,
         "team": "VFC Plauen",
         "played": 13,
         "wins": 2,
@@ -752,6 +730,28 @@
         "goals": "20:50",
         "diff": "-30",
         "points": 8
+      },
+      {
+        "position": 13,
+        "team": "FC Hertha 03 Zehlendorf (Aufsteiger DFB-Nachwuchsliga)",
+        "played": 13,
+        "wins": 10,
+        "draws": 1,
+        "losses": 2,
+        "goals": "44:17",
+        "diff": "+27",
+        "points": 0
+      },
+      {
+        "position": 14,
+        "team": "BFC Dynamo U19 (Aufsteiger DFB-Nachwuchsliga)",
+        "played": 13,
+        "wins": 10,
+        "draws": 3,
+        "losses": 0,
+        "goals": "40:20",
+        "diff": "+20",
+        "points": 0
       }
     ]
   }

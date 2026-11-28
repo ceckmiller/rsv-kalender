@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:54:07.001781+01:00",
+  "generated_at": "2026-11-28T23:49:45.318883+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -5250,6 +5250,19 @@
               "away_logo": "/assets/clubs/hertha-bsc-ii.png"
             },
             {
+              "id": "rl-md18-638eb818c28b",
+              "date": "",
+              "time": "",
+              "home": "FSV Zwickau",
+              "away": "FC Carl Zeiss Jena",
+              "result": null,
+              "location": "",
+              "matchday": 18,
+              "competition": "Regionalliga Nordost 2026/27",
+              "home_logo": "/assets/clubs/fsv-zwickau.png",
+              "away_logo": "/assets/clubs/fc-carl-zeiss-jena.png"
+            },
+            {
               "id": "rl-md18-194efe107ffd",
               "date": "",
               "time": "",
@@ -5310,25 +5323,13 @@
               "time": "16:00",
               "home": "Hallescher FC",
               "away": "Greifswalder FC",
-              "result": null,
+              "result": "0:1",
+              "halftime_result": null,
               "location": "",
               "matchday": 18,
               "competition": "Regionalliga Nordost 2026/27",
               "home_logo": "/assets/clubs/hallescher-fc.png",
               "away_logo": "/assets/clubs/greifswalder-fc.png"
-            },
-            {
-              "id": "rl-md18-79ce12059cad",
-              "date": "2026-11-29",
-              "time": "14:00",
-              "home": "FSV Zwickau",
-              "away": "FC Carl Zeiss Jena",
-              "result": null,
-              "location": "",
-              "matchday": 18,
-              "competition": "Regionalliga Nordost 2026/27",
-              "home_logo": "/assets/clubs/fsv-zwickau.png",
-              "away_logo": "/assets/clubs/fc-carl-zeiss-jena.png"
             },
             {
               "id": "rl-md18-2b3638c3c25c",
@@ -13724,16 +13725,16 @@
           "time": "12:00",
           "competition": "Regionalliga",
           "home": "RSV Eintracht 1949 U19",
-          "away": "BFC Dynamo U19",
+          "away": "BFC Dynamo U19 (Aufsteiger DFB-Nachwuchsliga)",
           "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-          "away_logo": "/assets/clubs/bfc-dynamo.png",
+          "away_logo": "/assets/clubs/bfc-dynamo-u19-aufsteiger-dfb-nachwuchsliga.png",
           "result": "0:0",
           "halftime_result": "0:0",
           "scorers": [],
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 1,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007021",
@@ -13756,7 +13757,7 @@
           "location": "Hauptplatz Bürgerschacht, Saarstr. 50, 08056 Zwickau",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Hauptplatz+B%C3%BCrgerschacht%2C+Saarstr.+50%2C+08056+Zwickau",
           "points": 2,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007025",
@@ -13779,7 +13780,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 2,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007033",
@@ -13787,9 +13788,9 @@
           "date": "2026-09-12",
           "time": "13:30",
           "competition": "Regionalliga",
-          "home": "FC Hertha 03 Zehlendorf",
+          "home": "FC Hertha 03 Zehlendorf (Aufsteiger DFB-Nachwuchsliga)",
           "away": "RSV Eintracht 1949 U19",
-          "home_logo": "/assets/clubs/fc-hertha-03-zehlendorf.png",
+          "home_logo": "/assets/clubs/fc-hertha-03-zehlendorf-aufsteiger-dfb-nachwuchsliga.png",
           "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
           "result": "3:0",
           "halftime_result": "0:0",
@@ -13801,7 +13802,7 @@
           "location": "Ernst-Reuter-Sportf. NR1, Onkel-Tom-Str. 40, 14169 Berlin",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Ernst-Reuter-Sportf.+NR1%2C+Onkel-Tom-Str.+40%2C+14169+Berlin",
           "points": 2,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007039",
@@ -13828,7 +13829,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 5,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007046",
@@ -13851,7 +13852,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 6,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007003",
@@ -13873,7 +13874,7 @@
           "location": "Sportpark SG Weißig Rasen, Heinrich-Lange-Str. 37, 01328 Dresden",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportpark+SG+Wei%C3%9Fig+Rasen%2C+Heinrich-Lange-Str.+37%2C+01328+Dresden",
           "points": 6,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007051",
@@ -13894,7 +13895,7 @@
           "location": "Stadion der Freundschaft, Dieter-Schulz-Platz, Buschmühlenweg 172, 15230 Frankfurt (Oder)",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+der+Freundschaft%2C+Dieter-Schulz-Platz%2C+Buschm%C3%BChlenweg+172%2C+15230+Frankfurt+%28Oder%29",
           "points": 6,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007060",
@@ -13920,7 +13921,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 9,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007070",
@@ -13938,7 +13939,7 @@
           "location": "Br.-Plache-Stadion Großfeld 1 KR, Connewitzer Str. 21, 04289 Leipzig",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Br.-Plache-Stadion+Gro%C3%9Ffeld+1+KR%2C+Connewitzer+Str.+21%2C+04289+Leipzig",
           "points": 10,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007074",
@@ -13962,7 +13963,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 10,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-710069003",
@@ -14014,7 +14015,7 @@
           "location": "H.-Rosenthal-Sp.anl. NR1, Kühler Weg 12, 14055 Berlin",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=H.-Rosenthal-Sp.anl.+NR1%2C+K%C3%BChler+Weg+12%2C+14055+Berlin",
           "points": 10,
-          "table_position": 9
+          "table_position": 7
         },
         {
           "id": "u19-690007088",
@@ -14040,7 +14041,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 13,
-          "table_position": 9
+          "table_position": 7
         }
       ],
       "fixtures": [
@@ -14136,9 +14137,9 @@
           "time": "12:00",
           "competition": "Regionalliga",
           "home": "RSV Eintracht 1949 U19",
-          "away": "BFC Dynamo U19",
+          "away": "BFC Dynamo U19 (Aufsteiger DFB-Nachwuchsliga)",
           "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-          "away_logo": "/assets/clubs/bfc-dynamo.png",
+          "away_logo": "/assets/clubs/bfc-dynamo-u19-aufsteiger-dfb-nachwuchsliga.png",
           "result": "0:0",
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
@@ -14186,9 +14187,9 @@
           "date": "2026-09-12",
           "time": "13:30",
           "competition": "Regionalliga",
-          "home": "FC Hertha 03 Zehlendorf",
+          "home": "FC Hertha 03 Zehlendorf (Aufsteiger DFB-Nachwuchsliga)",
           "away": "RSV Eintracht 1949 U19",
-          "home_logo": "/assets/clubs/fc-hertha-03-zehlendorf.png",
+          "home_logo": "/assets/clubs/fc-hertha-03-zehlendorf-aufsteiger-dfb-nachwuchsliga.png",
           "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
           "result": "3:0",
           "location": "Ernst-Reuter-Sportf. NR1, Onkel-Tom-Str. 40, 14169 Berlin",
@@ -14526,9 +14527,9 @@
           "date": "2027-03-06",
           "time": "13:00",
           "competition": "Regionalliga",
-          "home": "BFC Dynamo U19",
+          "home": "BFC Dynamo U19 (Aufsteiger DFB-Nachwuchsliga)",
           "away": "RSV Eintracht 1949 U19",
-          "home_logo": "/assets/clubs/bfc-dynamo.png",
+          "home_logo": "/assets/clubs/bfc-dynamo-u19-aufsteiger-dfb-nachwuchsliga.png",
           "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
           "result": "",
           "location": "Sportforum Kunstrasen KR2, Weißenseer Weg 51-55, 13053 Berlin",
@@ -14595,9 +14596,9 @@
           "time": "12:00",
           "competition": "Regionalliga",
           "home": "RSV Eintracht 1949 U19",
-          "away": "FC Hertha 03 Zehlendorf",
+          "away": "FC Hertha 03 Zehlendorf (Aufsteiger DFB-Nachwuchsliga)",
           "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-          "away_logo": "/assets/clubs/fc-hertha-03-zehlendorf.png",
+          "away_logo": "/assets/clubs/fc-hertha-03-zehlendorf-aufsteiger-dfb-nachwuchsliga.png",
           "result": "",
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
@@ -15342,14 +15343,14 @@
               "date": "2026-08-22",
               "time": "12:00",
               "home": "RSV Eintracht 1949 U19",
-              "away": "BFC Dynamo U19",
+              "away": "BFC Dynamo U19 (Aufsteiger DFB-Nachwuchsliga)",
               "result": "0:0",
               "halftime_result": "0:0",
               "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
               "matchday": 1,
               "team_fixture_id": "u19-690007011",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-              "away_logo": "/assets/clubs/bfc-dynamo.png"
+              "away_logo": "/assets/clubs/bfc-dynamo-u19-aufsteiger-dfb-nachwuchsliga.png"
             }
           ],
           "date": "2026-08-22",
@@ -15416,14 +15417,14 @@
               "id": "u19-690007033",
               "date": "2026-09-12",
               "time": "13:30",
-              "home": "FC Hertha 03 Zehlendorf",
+              "home": "FC Hertha 03 Zehlendorf (Aufsteiger DFB-Nachwuchsliga)",
               "away": "RSV Eintracht 1949 U19",
               "result": "3:0",
               "halftime_result": "0:0",
               "location": "Ernst-Reuter-Sportf. NR1, Onkel-Tom-Str. 40, 14169 Berlin",
               "matchday": 4,
               "team_fixture_id": "u19-690007033",
-              "home_logo": "/assets/clubs/fc-hertha-03-zehlendorf.png",
+              "home_logo": "/assets/clubs/fc-hertha-03-zehlendorf-aufsteiger-dfb-nachwuchsliga.png",
               "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
             }
           ],
@@ -16005,13 +16006,13 @@
               "id": "u19-690007102",
               "date": "2027-03-06",
               "time": "13:00",
-              "home": "BFC Dynamo U19",
+              "home": "BFC Dynamo U19 (Aufsteiger DFB-Nachwuchsliga)",
               "away": "RSV Eintracht 1949 U19",
               "result": null,
               "location": "Sportforum Kunstrasen KR2, Weißenseer Weg 51-55, 13053 Berlin",
               "matchday": 15,
               "team_fixture_id": "u19-690007102",
-              "home_logo": "/assets/clubs/bfc-dynamo.png",
+              "home_logo": "/assets/clubs/bfc-dynamo-u19-aufsteiger-dfb-nachwuchsliga.png",
               "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
             }
           ],
@@ -16146,13 +16147,13 @@
               "date": "2027-04-03",
               "time": "12:00",
               "home": "RSV Eintracht 1949 U19",
-              "away": "FC Hertha 03 Zehlendorf",
+              "away": "FC Hertha 03 Zehlendorf (Aufsteiger DFB-Nachwuchsliga)",
               "result": null,
               "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
               "matchday": 18,
               "team_fixture_id": "u19-690007124",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-              "away_logo": "/assets/clubs/fc-hertha-03-zehlendorf.png"
+              "away_logo": "/assets/clubs/fc-hertha-03-zehlendorf-aufsteiger-dfb-nachwuchsliga.png"
             }
           ],
           "date": "2027-04-03",
@@ -16800,15 +16801,27 @@
         },
         {
           "team": "Hallescher FC",
-          "played": 17,
+          "played": 18,
           "wins": 9,
           "draws": 7,
-          "losses": 1,
-          "goals": "26:14",
-          "diff": "+12",
+          "losses": 2,
+          "goals": "26:15",
+          "diff": "+11",
           "points": 34,
           "position": 3,
           "logo_url": "/assets/clubs/hallescher-fc.png"
+        },
+        {
+          "team": "Greifswalder FC",
+          "played": 18,
+          "wins": 9,
+          "draws": 5,
+          "losses": 4,
+          "goals": "37:25",
+          "diff": "+12",
+          "points": 32,
+          "position": 4,
+          "logo_url": "/assets/clubs/greifswalder-fc.png"
         },
         {
           "team": "BFC Dynamo",
@@ -16819,7 +16832,7 @@
           "goals": "25:16",
           "diff": "+9",
           "points": 32,
-          "position": 4,
+          "position": 5,
           "logo_url": "/assets/clubs/bfc-dynamo.png"
         },
         {
@@ -16831,7 +16844,7 @@
           "goals": "32:23",
           "diff": "+9",
           "points": 30,
-          "position": 5,
+          "position": 6,
           "logo_url": "/assets/clubs/vsg-altglienicke.png"
         },
         {
@@ -16843,20 +16856,8 @@
           "goals": "27:19",
           "diff": "+8",
           "points": 30,
-          "position": 6,
-          "logo_url": "/assets/clubs/erzgebirge-aue.png"
-        },
-        {
-          "team": "Greifswalder FC",
-          "played": 17,
-          "wins": 8,
-          "draws": 5,
-          "losses": 4,
-          "goals": "36:25",
-          "diff": "+11",
-          "points": 29,
           "position": 7,
-          "logo_url": "/assets/clubs/greifswalder-fc.png"
+          "logo_url": "/assets/clubs/erzgebirge-aue.png"
         },
         {
           "team": "FC Carl Zeiss Jena",
@@ -17448,30 +17449,6 @@
       "rows": [
         {
           "position": 1,
-          "team": "BFC Dynamo U19",
-          "played": 13,
-          "wins": 10,
-          "draws": 3,
-          "losses": 0,
-          "goals": "40:20",
-          "diff": "+20",
-          "points": 33,
-          "logo_url": "/assets/clubs/bfc-dynamo.png"
-        },
-        {
-          "position": 2,
-          "team": "FC Hertha 03 Zehlendorf",
-          "played": 13,
-          "wins": 10,
-          "draws": 1,
-          "losses": 2,
-          "goals": "44:17",
-          "diff": "+27",
-          "points": 31,
-          "logo_url": "/assets/clubs/fc-hertha-03-zehlendorf.png"
-        },
-        {
-          "position": 3,
           "team": "Berliner SC",
           "played": 13,
           "wins": 8,
@@ -17483,7 +17460,7 @@
           "logo_url": "/assets/clubs/berliner-sc.png"
         },
         {
-          "position": 4,
+          "position": 2,
           "team": "1. FC Lokomotive Leipzig U19",
           "played": 13,
           "wins": 8,
@@ -17495,7 +17472,7 @@
           "logo_url": "/assets/clubs/1-fc-lok-leipzig.png"
         },
         {
-          "position": 5,
+          "position": 3,
           "team": "Sport-Club Staaken 1919 U19",
           "played": 13,
           "wins": 6,
@@ -17507,7 +17484,7 @@
           "logo_url": "/assets/clubs/sport-club-staaken-1919.png"
         },
         {
-          "position": 6,
+          "position": 4,
           "team": "FSV Zwickau",
           "played": 13,
           "wins": 5,
@@ -17519,7 +17496,7 @@
           "logo_url": "/assets/clubs/fsv-zwickau.png"
         },
         {
-          "position": 7,
+          "position": 5,
           "team": "SC Borea Dresden",
           "played": 13,
           "wins": 6,
@@ -17531,7 +17508,7 @@
           "logo_url": "/assets/clubs/sc-borea-dresden.png"
         },
         {
-          "position": 8,
+          "position": 6,
           "team": "Tennis Borussia Berlin U19",
           "played": 13,
           "wins": 6,
@@ -17543,7 +17520,7 @@
           "logo_url": "/assets/clubs/tennis-borussia-berlin.png"
         },
         {
-          "position": 9,
+          "position": 7,
           "team": "RSV Eintracht 1949 U19",
           "played": 13,
           "wins": 3,
@@ -17555,7 +17532,7 @@
           "logo_url": "/assets/clubs/rsv-eintracht-1949.png"
         },
         {
-          "position": 10,
+          "position": 8,
           "team": "1. FC Frankfurt /​O.",
           "played": 13,
           "wins": 4,
@@ -17567,7 +17544,7 @@
           "logo_url": "/assets/clubs/1-fc-frankfurt-oder.png"
         },
         {
-          "position": 11,
+          "position": 9,
           "team": "Steglitzer FC Stern 1900",
           "played": 13,
           "wins": 2,
@@ -17579,7 +17556,7 @@
           "logo_url": "/assets/clubs/steglitzer-fc-stern-1900.png"
         },
         {
-          "position": 12,
+          "position": 10,
           "team": "FC Viktoria 1889 Berlin U19",
           "played": 13,
           "wins": 3,
@@ -17591,7 +17568,7 @@
           "logo_url": "/assets/clubs/fc-viktoria-1889-berlin.png"
         },
         {
-          "position": 13,
+          "position": 11,
           "team": "FC Mecklenburg Schwerin U19",
           "played": 13,
           "wins": 2,
@@ -17603,7 +17580,7 @@
           "logo_url": "/assets/clubs/fc-mecklenburg-schwerin.png"
         },
         {
-          "position": 14,
+          "position": 12,
           "team": "VFC Plauen",
           "played": 13,
           "wins": 2,
@@ -17613,6 +17590,30 @@
           "diff": "-30",
           "points": 8,
           "logo_url": "/assets/clubs/vfc-plauen.png"
+        },
+        {
+          "position": 13,
+          "team": "FC Hertha 03 Zehlendorf (Aufsteiger DFB-Nachwuchsliga)",
+          "played": 13,
+          "wins": 10,
+          "draws": 1,
+          "losses": 2,
+          "goals": "44:17",
+          "diff": "+27",
+          "points": 0,
+          "logo_url": "/assets/clubs/fc-hertha-03-zehlendorf-aufsteiger-dfb-nachwuchsliga.png"
+        },
+        {
+          "position": 14,
+          "team": "BFC Dynamo U19 (Aufsteiger DFB-Nachwuchsliga)",
+          "played": 13,
+          "wins": 10,
+          "draws": 3,
+          "losses": 0,
+          "goals": "40:20",
+          "diff": "+20",
+          "points": 0,
+          "logo_url": "/assets/clubs/bfc-dynamo-u19-aufsteiger-dfb-nachwuchsliga.png"
         }
       ]
     }
