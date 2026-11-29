@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:49:45.318883+01:00",
+  "generated_at": "2026-11-29T04:46:58.847479+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -1114,7 +1114,7 @@
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Preussen-Stadion+NR1%2C+Malteserstr.+24%2C+12249+Berlin",
           "is_home": true,
           "round": "",
-          "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/"
+          "ticket_url": ""
         },
         {
           "id": "rl-18",
@@ -7845,17 +7845,17 @@
         }
       ],
       "next_game": {
-        "id": "u21-690047158",
-        "matchday": 18,
-        "date": "2026-11-28",
-        "time": "13:00",
-        "competition": "Regionalliga",
+        "id": "rl-18",
+        "matchday": 3,
+        "date": "2026-11-29",
+        "time": "14:00",
+        "competition": "Regionalliga Nordost",
         "home": "RSV Eintracht 1949",
-        "away": "BFC Preussen",
+        "away": "BFC Preussen 1894",
         "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "away_logo": "/assets/clubs/bfc-preussen.png",
-        "location": "Preussen-Stadion NR1, Malteserstr. 24, 12249 Berlin",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Preussen-Stadion+NR1%2C+Malteserstr.+24%2C+12249+Berlin",
+        "away_logo": "/assets/clubs/bfc-preussen-1894.png",
+        "location": "Preußenstadion, Malteserstraße 24–36, 12249 Berlin-Lankwitz",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Preu%C3%9Fenstadion%2C+Malteserstra%C3%9Fe+24%E2%80%9336%2C+12249+Berlin-Lankwitz",
         "is_home": true,
         "round": "",
         "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/"
@@ -17043,7 +17043,7 @@
     },
     "u23": {
       "competition": "Kreisoberliga",
-      "updated_at": "Offizielle Tabelle · Stand: 28.11.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 29.11.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u23-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBRREG000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17243,7 +17243,7 @@
     },
     "u21": {
       "competition": "Kreisliga",
-      "updated_at": "Offizielle Tabelle · Stand: 28.11.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 29.11.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u21-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIDHKSO000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17443,7 +17443,7 @@
     },
     "u19": {
       "competition": "Regionalliga",
-      "updated_at": "Offizielle Tabelle · Stand: 28.11.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 29.11.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u19-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBBD8K000000VTVG0001VTR8C1K7",
       "rows": [
