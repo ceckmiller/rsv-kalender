@@ -2112,7 +2112,8 @@
           "time": "14:00",
           "home": "SV Tasmania Berlin",
           "away": "1. FC Magdeburg II",
-          "result": null,
+          "result": "1:2",
+          "halftime_result": null,
           "location": "",
           "matchday": 18,
           "competition": "Regionalliga Nordost 2026/27"

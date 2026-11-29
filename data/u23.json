@@ -416,7 +416,18 @@
       "source_url": "https://www.fussball.de/spiel/rsv-eintracht-1949-u23-brandenburger-sc-sued-05-ii/-/spiel/031D1II9IO000000VS5489BTVUS470OH",
       "match_number": "610138108",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBJO000035VV0AG08LVUPGND5I"
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBJO000035VV0AG08LVUPGND5I",
+      "result": "5:2",
+      "halftime_result": "4:1",
+      "scorers": [
+        "5. Minute – Maximilian Alexander Jger (RSV Eintracht 1949 U23) – 1:0",
+        "11. Minute – Dmytro Chornenkyi (RSV Eintracht 1949 U23) – 2:0",
+        "13. Minute – Chan Vasileios (Brandenburger SC Süd 05 II) – 2:1",
+        "18. Minute – Maximilian Alexander Jger (RSV Eintracht 1949 U23) – 3:1",
+        "27. Minute – Theodor Wiesner (RSV Eintracht 1949 U23) – 4:1",
+        "78. Minute – Justin Flint (Brandenburger SC Süd 05 II) – 4:2",
+        "90. Minute – Konstantin Vieres (RSV Eintracht 1949 U23) – 5:2"
+      ]
     },
     {
       "id": "u23-610138118",
