@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:47:39.788629+01:00",
+  "generated_at": "2026-11-30T04:26:54.251648+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -1131,7 +1131,7 @@
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Preu%C3%9Fenstadion%2C+Malteserstra%C3%9Fe+24%E2%80%9336%2C+12249+Berlin-Lankwitz",
           "is_home": true,
           "round": "",
-          "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/"
+          "ticket_url": ""
         },
         {
           "id": "rl-19",
@@ -7846,22 +7846,37 @@
         }
       ],
       "next_game": {
-        "id": "rl-18",
-        "matchday": 3,
-        "date": "2026-11-29",
-        "time": "14:00",
-        "competition": "Regionalliga Nordost",
+        "id": "rl-19",
+        "matchday": 19,
+        "date": "2026-12-04",
+        "time": "19:00",
+        "competition": "Regionalliga",
+        "home": "FSV 63 Luckenwalde",
+        "away": "RSV Eintracht 1949",
+        "home_logo": "/assets/clubs/fsv-63-luckenwalde.png",
+        "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+        "location": "Werner-Seelenbinder-Stadion, Straße des Friedens 42, 14943 Luckenwalde",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Werner-Seelenbinder-Stadion%2C+Stra%C3%9Fe+des+Friedens+42%2C+14943+Luckenwalde",
+        "is_home": false,
+        "round": "",
+        "ticket_url": ""
+      },
+      "next_home": {
+        "id": "rl-20",
+        "matchday": 20,
+        "date": "2026-12-12",
+        "time": "13:00",
+        "competition": "Regionalliga",
         "home": "RSV Eintracht 1949",
-        "away": "BFC Preussen 1894",
+        "away": "FC Carl Zeiss Jena",
         "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "away_logo": "/assets/clubs/bfc-preussen-1894.png",
-        "location": "Preußenstadion, Malteserstraße 24–36, 12249 Berlin-Lankwitz",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Preu%C3%9Fenstadion%2C+Malteserstra%C3%9Fe+24%E2%80%9336%2C+12249+Berlin-Lankwitz",
+        "away_logo": "/assets/clubs/fc-carl-zeiss-jena.png",
+        "location": "Preussen-Stadion NR1, Malteserstr. 24, 12249 Berlin",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Preussen-Stadion+NR1%2C+Malteserstr.+24%2C+12249+Berlin",
         "is_home": true,
         "round": "",
-        "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/"
-      },
-      "next_home": null
+        "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/5248831/"
+      }
     },
     "u23": {
       "name": "RSV Eintracht – U23",
@@ -13635,22 +13650,6 @@
         }
       ],
       "next_game": {
-        "id": "u21-610480111",
-        "matchday": 12,
-        "date": "2026-11-29",
-        "time": "15:30",
-        "competition": "Kreisliga",
-        "home": "SV 05 Rehbrücke",
-        "away": "RSV Eintracht 1949 U21",
-        "home_logo": "/assets/clubs/sv-05-rehbruecke.png",
-        "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "location": "Sportplatz Rehbrücke, Kunstrasenplatz, Andersenweg, 14558 Nuthetal",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Rehbr%C3%BCcke%2C+Kunstrasenplatz%2C+Andersenweg%2C+14558+Nuthetal",
-        "is_home": false,
-        "round": "",
-        "ticket_url": ""
-      },
-      "next_home": {
         "id": "u21-610480116",
         "matchday": 13,
         "date": "2026-12-06",
@@ -13665,7 +13664,8 @@
         "is_home": true,
         "round": "",
         "ticket_url": ""
-      }
+      },
+      "next_home": null
     },
     "u19": {
       "name": "RSV Eintracht – U19",
@@ -16396,17 +16396,17 @@
         }
       ],
       "next_game": {
-        "id": "u19-860002238",
+        "id": "u19-690002065",
         "matchday": null,
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "time": "13:00",
-        "competition": "Landesfreundschaftsspiele",
-        "home": "Viktoria Berlin",
+        "competition": "Regionalfreundschaftsspiele",
+        "home": "FC Hertha 03",
         "away": "RSV Eintracht 1949 U19",
-        "home_logo": "/assets/clubs/viktoria-berlin.png",
+        "home_logo": "/assets/clubs/fc-hertha-03.png",
         "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "location": "Stadion Lichterfelde KR2, Ostpreußendamm 3-17, 12207 Berlin",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+Lichterfelde+KR2%2C+Ostpreu%C3%9Fendamm+3-17%2C+12207+Berlin",
+        "location": "Ernst-Reuter-Sportf. KR1, Onkel-Tom-Str. 40, 14169 Berlin",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Ernst-Reuter-Sportf.+KR1%2C+Onkel-Tom-Str.+40%2C+14169+Berlin",
         "is_home": false,
         "round": "",
         "ticket_url": ""
@@ -17086,7 +17086,7 @@
     },
     "u23": {
       "competition": "Kreisoberliga",
-      "updated_at": "Offizielle Tabelle · Stand: 29.11.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 30.11.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u23-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBRREG000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17286,7 +17286,7 @@
     },
     "u21": {
       "competition": "Kreisliga",
-      "updated_at": "Offizielle Tabelle · Stand: 29.11.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 30.11.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u21-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIDHKSO000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17486,7 +17486,7 @@
     },
     "u19": {
       "competition": "Regionalliga",
-      "updated_at": "Offizielle Tabelle · Stand: 29.11.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 30.11.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u19-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBBD8K000000VTVG0001VTR8C1K7",
       "rows": [
