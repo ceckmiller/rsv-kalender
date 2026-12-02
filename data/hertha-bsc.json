@@ -365,6 +365,20 @@
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GN81S00001EVV0AG08LVUPGND5I",
       "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
       "location_source": "https://www.fussball.de/spiel/hertha-bsc-vfl-osnabrueck/-/spiel/031BG6BNBK000000VS5489BUVUR5FS5A"
+    },
+    {
+      "id": "u21-890001202",
+      "date": "2027-02-28",
+      "time": "13:30",
+      "home": "Hertha BSC",
+      "away": "SG Dynamo Dresden",
+      "competition": "2.Bundesliga 2026/27",
+      "source_url": "https://www.fussball.de/spiel/hertha-bsc-sg-dynamo-dresden/-/spiel/031BG6BOAG000000VS5489BUVUR5FS5A",
+      "match_number": "890001202",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006LVV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBRC00003JVV0AG08LVUPGND5I",
+      "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
+      "location_source": "https://www.fussball.de/spiel/hertha-bsc-sg-dynamo-dresden/-/spiel/031BG6BOAG000000VS5489BUVUR5FS5A"
     }
   ]
 }

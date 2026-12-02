@@ -2239,7 +2239,7 @@
         {
           "id": "rl-md20-118a5c510377",
           "date": "2026-12-11",
-          "time": "19:00",
+          "time": "18:00",
           "home": "BFC Dynamo",
           "away": "Erzgebirge Aue",
           "result": null,
@@ -2270,6 +2270,17 @@
           "competition": "Regionalliga Nordost 2026/27"
         },
         {
+          "id": "rl-md20-e3c08c193905",
+          "date": "2026-12-11",
+          "time": "19:30",
+          "home": "FSV Zwickau",
+          "away": "Chemnitzer FC",
+          "result": null,
+          "location": "",
+          "matchday": 20,
+          "competition": "Regionalliga Nordost 2026/27"
+        },
+        {
           "id": "rl-md20-a0d5d1289b41",
           "date": "2026-12-12",
           "time": "13:00",
@@ -2287,17 +2298,6 @@
           "time": "14:00",
           "home": "FSV 63 Luckenwalde",
           "away": "1. FC Magdeburg II",
-          "result": null,
-          "location": "",
-          "matchday": 20,
-          "competition": "Regionalliga Nordost 2026/27"
-        },
-        {
-          "id": "rl-md20-d8c896e49cb1",
-          "date": "2026-12-12",
-          "time": "14:00",
-          "home": "FSV Zwickau",
-          "away": "Chemnitzer FC",
           "result": null,
           "location": "",
           "matchday": 20,
