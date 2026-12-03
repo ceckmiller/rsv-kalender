@@ -238,7 +238,18 @@
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNHAK00001AVV0AG08LVUPGND5I",
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006LVV0AG08LVUPGND5I",
       "location": "Allianz Arena, Werner-Heisenberg-Allee 25, 80939 München",
-      "location_source": "https://www.fussball.de/spiel/fc-bayern-muenchen-hertha-bsc/-/spiel/032JP5BT3C000000VS5489BUVSGKI48U"
+      "location_source": "https://www.fussball.de/spiel/fc-bayern-muenchen-hertha-bsc/-/spiel/032JP5BT3C000000VS5489BUVSGKI48U",
+      "result": "6:1",
+      "halftime_result": "3:1",
+      "scorers": [
+        "2. Minute – Michael Akpovie Olise (FC Bayern München) – 1:0",
+        "12. Minute – Marius Gersbeck (FC Bayern München) – 2:0",
+        "22. Minute – Aleksandar Pavlovic (FC Bayern München) – 3:0",
+        "45. Minute – Kevin Simone Sessa (Hertha BSC) – 3:1",
+        "67. Minute – Tom Bischof (FC Bayern München) – 4:1",
+        "82. Minute – Aleksandar Pavlovic (FC Bayern München) – 5:1",
+        "90. Minute – Aleksandar Pavlovic (FC Bayern München) – 6:1"
+      ]
     },
     {
       "id": "u21-890001120",
