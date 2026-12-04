@@ -1,7 +1,7 @@
 {
   "regionalliga": {
     "competition": "Regionalliga Nordost",
-    "updated_at": "Aktueller Stand (bis 18. Spieltag)",
+    "updated_at": "Aktueller Stand (bis 19. Spieltag)",
     "rows": [
       {
         "team": "FC Rot-Weiß Erfurt",
@@ -81,6 +81,17 @@
         "position": 7
       },
       {
+        "team": "1. FC Magdeburg II",
+        "played": 19,
+        "wins": 8,
+        "draws": 4,
+        "losses": 7,
+        "goals": "38:37",
+        "diff": "+1",
+        "points": 28,
+        "position": 8
+      },
+      {
         "team": "FC Carl Zeiss Jena",
         "played": 17,
         "wins": 8,
@@ -89,28 +100,17 @@
         "goals": "25:17",
         "diff": "+8",
         "points": 27,
-        "position": 8
-      },
-      {
-        "team": "1. FC Lok Leipzig",
-        "played": 17,
-        "wins": 7,
-        "draws": 6,
-        "losses": 4,
-        "goals": "35:29",
-        "diff": "+6",
-        "points": 27,
         "position": 9
       },
       {
-        "team": "1. FC Magdeburg II",
+        "team": "1. FC Lok Leipzig",
         "played": 18,
         "wins": 7,
-        "draws": 4,
-        "losses": 7,
-        "goals": "37:37",
-        "diff": "0",
-        "points": 25,
+        "draws": 6,
+        "losses": 5,
+        "goals": "35:30",
+        "diff": "+5",
+        "points": 27,
         "position": 10
       },
       {
@@ -180,25 +180,25 @@
         "position": 16
       },
       {
-        "team": "RSV Eintracht 1949",
-        "played": 17,
-        "wins": 2,
-        "draws": 3,
-        "losses": 12,
-        "goals": "16:39",
+        "team": "FSV 63 Luckenwalde",
+        "played": 19,
+        "wins": 3,
+        "draws": 2,
+        "losses": 14,
+        "goals": "19:42",
         "diff": "-23",
-        "points": 9,
+        "points": 11,
         "position": 17
       },
       {
-        "team": "FSV 63 Luckenwalde",
+        "team": "RSV Eintracht 1949",
         "played": 18,
         "wins": 2,
-        "draws": 2,
-        "losses": 14,
-        "goals": "18:42",
+        "draws": 3,
+        "losses": 13,
+        "goals": "16:40",
         "diff": "-24",
-        "points": 8,
+        "points": 9,
         "position": 18
       },
       {

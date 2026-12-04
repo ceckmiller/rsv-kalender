@@ -632,14 +632,20 @@
       "home": "FSV 63 Luckenwalde",
       "away": "RSV Eintracht 1949",
       "competition": "Regionalliga 2026/27",
-      "result": null,
+      "result": "1:0",
       "location": "Werner-Seelenbinder-Stadion, Straße des Friedens 42, 14943 Luckenwalde",
       "source_url": "https://www.fussball.de/spiel/fsv-63-luckenwalde-rsv-eintracht-1949/-/spiel/031DEIC9BC000000VS5489BUVUR5FS5A",
       "report_url": "https://datencenter.dfb.de/datencenter/regionalliga-nordost/2026-2027/19-spieltag/fsv-63-luckenwalde-rsv-eintracht-1949-2426152",
       "match_number": "690047171",
       "location_source": "https://www.fussball.de/spiel/fsv-63-luckenwalde-rsv-eintracht-1949/-/spiel/031DEIC9BC000000VS5489BUVUR5FS5A",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000037VV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I"
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "halftime_result": "1:0",
+      "scorers": [
+        "3. Minute – Lucas Will (FSV 63 Luckenwalde) – 1:0"
+      ],
+      "referee": "Kai Kaltwaßer",
+      "attendance": 477
     },
     {
       "id": "rl-20",

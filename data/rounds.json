@@ -2128,12 +2128,24 @@
       "round": "19",
       "matches": [
         {
+          "id": "rl-md19-5b9e7eaa42a9",
+          "date": "",
+          "time": "",
+          "home": "Hertha BSC II",
+          "away": "VSG Altglienicke",
+          "result": null,
+          "location": "",
+          "matchday": 19,
+          "competition": "Regionalliga Nordost 2026/27"
+        },
+        {
           "id": "rl-md19-dd606364ad1d",
           "date": "2026-12-04",
           "time": "19:00",
           "home": "FSV 63 Luckenwalde",
           "away": "RSV Eintracht 1949",
-          "result": null,
+          "result": "1:0",
+          "halftime_result": "1:0",
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27",
@@ -2145,18 +2157,8 @@
           "time": "19:00",
           "home": "1. FC Magdeburg II",
           "away": "1. FC Lok Leipzig",
-          "result": null,
-          "location": "",
-          "matchday": 19,
-          "competition": "Regionalliga Nordost 2026/27"
-        },
-        {
-          "id": "rl-md19-2d0b32ed5fd0",
-          "date": "2026-12-04",
-          "time": "19:00",
-          "home": "Hertha BSC II",
-          "away": "VSG Altglienicke",
-          "result": null,
+          "result": "1:0",
+          "halftime_result": null,
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27"
