@@ -263,7 +263,17 @@
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GN7A4000015VV0AG08LVUPGND5I",
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006LVV0AG08LVUPGND5I",
       "location": "Heinz von Heiden Arena, Robert-Enke-Str. 3, 30169 Hannover",
-      "location_source": "https://www.fussball.de/spiel/hannover-96-hertha-bsc/-/spiel/031BG6BG4C000000VS5489BUVUR5FS5A"
+      "location_source": "https://www.fussball.de/spiel/hannover-96-hertha-bsc/-/spiel/031BG6BG4C000000VS5489BUVUR5FS5A",
+      "result": "3:3",
+      "halftime_result": "0:2",
+      "scorers": [
+        "15. Minute – Josip Brekalo (Hertha BSC) – 0:1",
+        "18. Minute – Jn Dagur Thorsteinsson (Hertha BSC) – 0:2",
+        "74. Minute – Ime Daniel Okon (Hannover 96) – 1:2",
+        "75. Minute – Oluwaseun Adewumi (Hertha BSC) – 1:3",
+        "86. Minute – Stefn Teitur Thrdarson (Hannover 96) – 2:3",
+        "90. Minute – Leo Weinkauf (Hannover 96) – 3:3"
+      ]
     },
     {
       "id": "u21-890001127",

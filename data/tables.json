@@ -5,14 +5,25 @@
     "rows": [
       {
         "team": "FC Rot-Weiß Erfurt",
-        "played": 18,
+        "played": 19,
         "wins": 13,
         "draws": 4,
-        "losses": 1,
-        "goals": "53:19",
-        "diff": "+34",
+        "losses": 2,
+        "goals": "54:21",
+        "diff": "+33",
         "points": 43,
         "position": 1
+      },
+      {
+        "team": "Hallescher FC",
+        "played": 19,
+        "wins": 10,
+        "draws": 7,
+        "losses": 2,
+        "goals": "28:16",
+        "diff": "+12",
+        "points": 37,
+        "position": 2
       },
       {
         "team": "Chemnitzer FC",
@@ -23,7 +34,7 @@
         "goals": "36:17",
         "diff": "+19",
         "points": 36,
-        "position": 2
+        "position": 3
       },
       {
         "team": "Greifswalder FC",
@@ -34,18 +45,18 @@
         "goals": "40:25",
         "diff": "+15",
         "points": 35,
-        "position": 3
+        "position": 4
       },
       {
-        "team": "Hallescher FC",
-        "played": 18,
-        "wins": 9,
-        "draws": 7,
-        "losses": 2,
-        "goals": "26:15",
-        "diff": "+11",
-        "points": 34,
-        "position": 4
+        "team": "Erzgebirge Aue",
+        "played": 17,
+        "wins": 10,
+        "draws": 3,
+        "losses": 4,
+        "goals": "32:19",
+        "diff": "+13",
+        "points": 33,
+        "position": 5
       },
       {
         "team": "BFC Dynamo",
@@ -56,7 +67,7 @@
         "goals": "25:16",
         "diff": "+9",
         "points": 32,
-        "position": 5
+        "position": 6
       },
       {
         "team": "VSG Altglienicke",
@@ -66,17 +77,6 @@
         "losses": 5,
         "goals": "32:23",
         "diff": "+9",
-        "points": 30,
-        "position": 6
-      },
-      {
-        "team": "Erzgebirge Aue",
-        "played": 16,
-        "wins": 9,
-        "draws": 3,
-        "losses": 4,
-        "goals": "27:19",
-        "diff": "+8",
         "points": 30,
         "position": 7
       },
@@ -170,12 +170,12 @@
       },
       {
         "team": "SV Tasmania Berlin",
-        "played": 18,
+        "played": 19,
         "wins": 3,
         "draws": 3,
-        "losses": 12,
-        "goals": "28:53",
-        "diff": "-25",
+        "losses": 13,
+        "goals": "28:58",
+        "diff": "-30",
         "points": 12,
         "position": 16
       },

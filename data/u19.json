@@ -429,7 +429,17 @@
       "source_url": "https://www.fussball.de/spiel/fc-hertha-03-rsv-eintracht-1949-u19/-/spiel/032Q727I4S000000VS5489BUVT7T9F23",
       "match_number": "690002065",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC000046VV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I"
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "result": "6:0",
+      "halftime_result": "4:0",
+      "scorers": [
+        "7. Minute – Jonathan Braun (FC Hertha 03) – 1:0",
+        "23. Minute – Ali Al-Asadi (FC Hertha 03) – 2:0",
+        "28. Minute – Mateo Nubeck (FC Hertha 03) – 3:0",
+        "40. Minute – Jayden Joel Fofie (FC Hertha 03) – 4:0",
+        "80. Minute – Ali Al-Asadi (FC Hertha 03) – 5:0",
+        "86. Minute – Fynn Hartl (FC Hertha 03) – 6:0"
+      ]
     },
     {
       "id": "u19-690002063",

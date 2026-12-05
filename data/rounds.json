@@ -2181,7 +2181,8 @@
           "time": "14:00",
           "home": "Erzgebirge Aue",
           "away": "SV Tasmania Berlin",
-          "result": null,
+          "result": "5:0",
+          "halftime_result": null,
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27"
@@ -2192,7 +2193,8 @@
           "time": "14:00",
           "home": "FC Rot-Weiß Erfurt",
           "away": "Hallescher FC",
-          "result": null,
+          "result": "1:2",
+          "halftime_result": null,
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27"
