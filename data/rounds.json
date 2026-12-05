@@ -2169,7 +2169,8 @@
           "time": "13:00",
           "home": "Greifswalder FC",
           "away": "FSV Zwickau",
-          "result": null,
+          "result": "3:0",
+          "halftime_result": null,
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27"

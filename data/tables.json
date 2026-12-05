@@ -26,6 +26,17 @@
         "position": 2
       },
       {
+        "team": "Greifswalder FC",
+        "played": 19,
+        "wins": 10,
+        "draws": 5,
+        "losses": 4,
+        "goals": "40:25",
+        "diff": "+15",
+        "points": 35,
+        "position": 3
+      },
+      {
         "team": "Hallescher FC",
         "played": 18,
         "wins": 9,
@@ -34,17 +45,6 @@
         "goals": "26:15",
         "diff": "+11",
         "points": 34,
-        "position": 3
-      },
-      {
-        "team": "Greifswalder FC",
-        "played": 18,
-        "wins": 9,
-        "draws": 5,
-        "losses": 4,
-        "goals": "37:25",
-        "diff": "+12",
-        "points": 32,
         "position": 4
       },
       {
@@ -115,12 +115,12 @@
       },
       {
         "team": "FSV Zwickau",
-        "played": 17,
+        "played": 18,
         "wins": 5,
         "draws": 5,
-        "losses": 7,
-        "goals": "21:30",
-        "diff": "-9",
+        "losses": 8,
+        "goals": "21:33",
+        "diff": "-12",
         "points": 20,
         "position": 11
       },
@@ -244,6 +244,17 @@
       },
       {
         "position": 2,
+        "team": "BSG Stahl Brandenburg U23",
+        "played": 13,
+        "wins": 7,
+        "draws": 3,
+        "losses": 3,
+        "goals": "42:32",
+        "diff": "+10",
+        "points": 24
+      },
+      {
+        "position": 3,
         "team": "Fortuna Babelsberg II",
         "played": 12,
         "wins": 6,
@@ -252,17 +263,6 @@
         "goals": "32:21",
         "diff": "+11",
         "points": 23
-      },
-      {
-        "position": 3,
-        "team": "BSG Stahl Brandenburg U23",
-        "played": 12,
-        "wins": 6,
-        "draws": 3,
-        "losses": 3,
-        "goals": "38:29",
-        "diff": "+9",
-        "points": 21
       },
       {
         "position": 4,
@@ -377,12 +377,12 @@
       {
         "position": 14,
         "team": "SV Ruhlsdorf",
-        "played": 13,
+        "played": 14,
         "wins": 4,
         "draws": 1,
-        "losses": 8,
-        "goals": "32:48",
-        "diff": "-16",
+        "losses": 9,
+        "goals": "35:52",
+        "diff": "-17",
         "points": 13
       },
       {

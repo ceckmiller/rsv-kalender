@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:22:00.760225+01:00",
+  "generated_at": "2026-12-05T15:21:07.023921+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -5477,7 +5477,8 @@
               "time": "13:00",
               "home": "Greifswalder FC",
               "away": "FSV Zwickau",
-              "result": null,
+              "result": "3:0",
+              "halftime_result": null,
               "location": "",
               "matchday": 19,
               "competition": "Regionalliga Nordost 2026/27",
@@ -16872,6 +16873,18 @@
           "logo_url": "/assets/clubs/chemnitzer-fc.png"
         },
         {
+          "team": "Greifswalder FC",
+          "played": 19,
+          "wins": 10,
+          "draws": 5,
+          "losses": 4,
+          "goals": "40:25",
+          "diff": "+15",
+          "points": 35,
+          "position": 3,
+          "logo_url": "/assets/clubs/greifswalder-fc.png"
+        },
+        {
           "team": "Hallescher FC",
           "played": 18,
           "wins": 9,
@@ -16880,20 +16893,8 @@
           "goals": "26:15",
           "diff": "+11",
           "points": 34,
-          "position": 3,
-          "logo_url": "/assets/clubs/hallescher-fc.png"
-        },
-        {
-          "team": "Greifswalder FC",
-          "played": 18,
-          "wins": 9,
-          "draws": 5,
-          "losses": 4,
-          "goals": "37:25",
-          "diff": "+12",
-          "points": 32,
           "position": 4,
-          "logo_url": "/assets/clubs/greifswalder-fc.png"
+          "logo_url": "/assets/clubs/hallescher-fc.png"
         },
         {
           "team": "BFC Dynamo",
@@ -16969,12 +16970,12 @@
         },
         {
           "team": "FSV Zwickau",
-          "played": 17,
+          "played": 18,
           "wins": 5,
           "draws": 5,
-          "losses": 7,
-          "goals": "21:30",
-          "diff": "-9",
+          "losses": 8,
+          "goals": "21:33",
+          "diff": "-12",
           "points": 20,
           "position": 11,
           "logo_url": "/assets/clubs/fsv-zwickau.png"
@@ -17133,6 +17134,18 @@
         },
         {
           "position": 2,
+          "team": "BSG Stahl Brandenburg U23",
+          "played": 13,
+          "wins": 7,
+          "draws": 3,
+          "losses": 3,
+          "goals": "42:32",
+          "diff": "+10",
+          "points": 24,
+          "logo_url": "/assets/clubs/bsg-stahl-brandenburg-u23.png"
+        },
+        {
+          "position": 3,
           "team": "Fortuna Babelsberg II",
           "played": 12,
           "wins": 6,
@@ -17142,18 +17155,6 @@
           "diff": "+11",
           "points": 23,
           "logo_url": "/assets/clubs/fortuna-babelsberg-ii.png"
-        },
-        {
-          "position": 3,
-          "team": "BSG Stahl Brandenburg U23",
-          "played": 12,
-          "wins": 6,
-          "draws": 3,
-          "losses": 3,
-          "goals": "38:29",
-          "diff": "+9",
-          "points": 21,
-          "logo_url": "/assets/clubs/bsg-stahl-brandenburg-u23.png"
         },
         {
           "position": 4,
@@ -17278,12 +17279,12 @@
         {
           "position": 14,
           "team": "SV Ruhlsdorf",
-          "played": 13,
+          "played": 14,
           "wins": 4,
           "draws": 1,
-          "losses": 8,
-          "goals": "32:48",
-          "diff": "-16",
+          "losses": 9,
+          "goals": "35:52",
+          "diff": "-17",
           "points": 13,
           "logo_url": "/assets/clubs/sv-ruhlsdorf.png"
         },
