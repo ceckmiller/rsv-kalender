@@ -400,6 +400,20 @@
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBRC00003JVV0AG08LVUPGND5I",
       "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
       "location_source": "https://www.fussball.de/spiel/hertha-bsc-sg-dynamo-dresden/-/spiel/031BG6BOAG000000VS5489BUVUR5FS5A"
+    },
+    {
+      "id": "u21-890001215",
+      "date": "2027-03-02",
+      "time": "18:30",
+      "home": "SpVgg Greuther Fürth",
+      "away": "Hertha BSC",
+      "competition": "2.Bundesliga 2026/27",
+      "source_url": "https://www.fussball.de/spiel/spvgg-greuther-fuerth-hertha-bsc/-/spiel/031BG6BQ04000000VS5489BUVUR5FS5A",
+      "match_number": "890001215",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNKDG00001AVV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006LVV0AG08LVUPGND5I",
+      "location": "Sportpark Ronhof, Thomas Sommer, Laubenweg 60, 90765 Fürth",
+      "location_source": "https://www.fussball.de/spiel/spvgg-greuther-fuerth-hertha-bsc/-/spiel/031BG6BQ04000000VS5489BUVUR5FS5A"
     }
   ]
 }

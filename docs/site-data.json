@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:58:49.356697+01:00",
+  "generated_at": "2026-12-06T04:16:26.996198+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -16835,6 +16835,23 @@
           "is_home": true,
           "round": "",
           "ticket_url": ""
+        },
+        {
+          "id": "u21-890001215",
+          "matchday": 20,
+          "date": "2027-03-02",
+          "time": "18:30",
+          "competition": "2.Bundesliga",
+          "home": "SpVgg Greuther Fürth",
+          "away": "Hertha BSC",
+          "home_logo": "/assets/clubs/spvgg-greuther-fuerth.png",
+          "away_logo": "/assets/clubs/hertha-bsc.png",
+          "result": "",
+          "location": "Sportpark Ronhof, Thomas Sommer, Laubenweg 60, 90765 Fürth",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportpark+Ronhof%2C+Thomas+Sommer%2C+Laubenweg+60%2C+90765+F%C3%BCrth",
+          "is_home": false,
+          "round": "",
+          "ticket_url": ""
         }
       ],
       "next_game": {
@@ -17129,7 +17146,7 @@
     },
     "u23": {
       "competition": "Kreisoberliga",
-      "updated_at": "Offizielle Tabelle · Stand: 05.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 06.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u23-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBRREG000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17329,7 +17346,7 @@
     },
     "u21": {
       "competition": "Kreisliga",
-      "updated_at": "Offizielle Tabelle · Stand: 05.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 06.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u21-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIDHKSO000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17529,7 +17546,7 @@
     },
     "u19": {
       "competition": "Regionalliga",
-      "updated_at": "Offizielle Tabelle · Stand: 05.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 06.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u19-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBBD8K000000VTVG0001VTR8C1K7",
       "rows": [
