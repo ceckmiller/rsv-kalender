@@ -440,7 +440,16 @@
       "source_url": "https://www.fussball.de/spiel/sg-michendorf-ii-rsv-eintracht-1949-u23/-/spiel/031D1II9AG000000VS5489BTVUS470OH",
       "match_number": "610138118",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000089VV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I"
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "result": "0:5",
+      "halftime_result": "0:2",
+      "scorers": [
+        "13. Minute – Oliver Schmidhauser (RSV Eintracht 1949 U23) – 0:1",
+        "44. Minute – Julius Graber (RSV Eintracht 1949 U23) – 0:2",
+        "46. Minute – Oliver Schmidhauser (RSV Eintracht 1949 U23) – 0:3",
+        "54. Minute – Dmytro Chornenkyi (RSV Eintracht 1949 U23) – 0:4",
+        "88. Minute – Oliver Schmidhauser (RSV Eintracht 1949 U23) – 0:5"
+      ]
     },
     {
       "id": "u23-610138047",

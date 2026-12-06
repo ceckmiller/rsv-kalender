@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:16:26.996198+01:00",
+  "generated_at": "2026-12-06T21:29:31.150780+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -5519,7 +5519,8 @@
               "time": "13:00",
               "home": "BFC Preussen 1894",
               "away": "Chemnitzer FC",
-              "result": null,
+              "result": "0:2",
+              "halftime_result": null,
               "location": "",
               "matchday": 19,
               "competition": "Regionalliga Nordost 2026/27",
@@ -5532,7 +5533,8 @@
               "time": "14:00",
               "home": "BSG Chemie Leipzig",
               "away": "BFC Dynamo",
-              "result": null,
+              "result": "2:2",
+              "halftime_result": null,
               "location": "",
               "matchday": 19,
               "competition": "Regionalliga Nordost 2026/27",
@@ -5545,7 +5547,8 @@
               "time": "14:00",
               "home": "FC Carl Zeiss Jena",
               "away": "SV Babelsberg 03",
-              "result": null,
+              "result": "2:2",
+              "halftime_result": null,
               "location": "",
               "matchday": 19,
               "competition": "Regionalliga Nordost 2026/27",
@@ -8021,7 +8024,7 @@
           "location": "Sportplatz Ziesar, Schopsdorfer Chaussee 17, 14793 Ziesar",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Ziesar%2C+Schopsdorfer+Chaussee+17%2C+14793+Ziesar",
           "points": 0,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-liga-20260906",
@@ -8044,7 +8047,7 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 0,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138020",
@@ -8066,7 +8069,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 3,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138026",
@@ -8087,7 +8090,7 @@
           "location": "Sportplatz Geltow Am Mühlenberg, Am Wasser 3, 14548 Schwielowsee",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Geltow+Am+M%C3%BChlenberg%2C+Am+Wasser+3%2C+14548+Schwielowsee",
           "points": 4,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138036",
@@ -8112,7 +8115,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 5,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-710089074",
@@ -8159,7 +8162,7 @@
           "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Stra%C3%9Fe%2C+Platz+1%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 6,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138061",
@@ -8182,7 +8185,7 @@
           "location": "Rudolf-Harbig-Stadion, Am Schillerpark 3, 14662 Friesack",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Rudolf-Harbig-Stadion%2C+Am+Schillerpark+3%2C+14662+Friesack",
           "points": 7,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138068",
@@ -8208,7 +8211,7 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 10,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138076",
@@ -8231,7 +8234,7 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 13,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138082",
@@ -8255,7 +8258,7 @@
           "location": "Sportplatz Bredow, Oranienburger Str. 10b, 14656 Brieselang",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Bredow%2C+Oranienburger+Str.+10b%2C+14656+Brieselang",
           "points": 13,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-710089095",
@@ -8300,7 +8303,7 @@
           "location": "Sportplatz Pessin, Straße der Jugend 26, 14641 Pessin",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Pessin%2C+Stra%C3%9Fe+der+Jugend+26%2C+14641+Pessin",
           "points": 13,
-          "table_position": 8
+          "table_position": 6
         },
         {
           "id": "u23-610138108",
@@ -8326,7 +8329,31 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 16,
-          "table_position": 8
+          "table_position": 6
+        },
+        {
+          "id": "u23-610138118",
+          "matchday": 14,
+          "date": "2026-12-06",
+          "time": "15:30",
+          "competition": "Kreisoberliga",
+          "home": "SG Michendorf II",
+          "away": "RSV Eintracht 1949 U23",
+          "home_logo": "/assets/clubs/sg-michendorf-ii.png",
+          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "result": "0:5",
+          "halftime_result": "0:2",
+          "scorers": [
+            "13. Minute – Oliver Schmidhauser (RSV Eintracht 1949 U23) – 0:1",
+            "44. Minute – Julius Graber (RSV Eintracht 1949 U23) – 0:2",
+            "46. Minute – Oliver Schmidhauser (RSV Eintracht 1949 U23) – 0:3",
+            "54. Minute – Dmytro Chornenkyi (RSV Eintracht 1949 U23) – 0:4",
+            "88. Minute – Oliver Schmidhauser (RSV Eintracht 1949 U23) – 0:5"
+          ],
+          "location": "Sportplatz Hellerfichten, Hauptplatz KR, Teltower Str., 14552 Michendorf",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Hellerfichten%2C+Hauptplatz+KR%2C+Teltower+Str.%2C+14552+Michendorf",
+          "points": 19,
+          "table_position": 6
         }
       ],
       "fixtures": [
@@ -8680,7 +8707,7 @@
           "away": "RSV Eintracht 1949 U23",
           "home_logo": "/assets/clubs/sg-michendorf-ii.png",
           "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-          "result": "",
+          "result": "0:5",
           "location": "Sportplatz Hellerfichten, Hauptplatz KR, Teltower Str., 14552 Michendorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Hellerfichten%2C+Hauptplatz+KR%2C+Teltower+Str.%2C+14552+Michendorf",
           "is_home": false,
@@ -10256,7 +10283,8 @@
               "time": "15:30",
               "home": "SG Michendorf II",
               "away": "RSV Eintracht 1949 U23",
-              "result": null,
+              "result": "0:5",
+              "halftime_result": "0:2",
               "location": "Sportplatz Hellerfichten, Hauptplatz KR, Teltower Str., 14552 Michendorf",
               "matchday": 14,
               "team_fixture_id": "u23-610138118",
@@ -10676,17 +10704,17 @@
         }
       ],
       "next_game": {
-        "id": "u23-610138118",
-        "matchday": 14,
-        "date": "2026-12-06",
-        "time": "15:30",
+        "id": "u23-610138047",
+        "matchday": 15,
+        "date": "2026-12-13",
+        "time": "13:00",
         "competition": "Kreisoberliga",
-        "home": "SG Michendorf II",
+        "home": "BSG Stahl Brandenburg U23",
         "away": "RSV Eintracht 1949 U23",
-        "home_logo": "/assets/clubs/sg-michendorf-ii.png",
+        "home_logo": "/assets/clubs/bsg-stahl-brandenburg-u23.png",
         "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "location": "Sportplatz Hellerfichten, Hauptplatz KR, Teltower Str., 14552 Michendorf",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Hellerfichten%2C+Hauptplatz+KR%2C+Teltower+Str.%2C+14552+Michendorf",
+        "location": "Stadion am Quenz, Platz 2, Thüringer Str. 251, 14770 Brandenburg an der Havel",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+am+Quenz%2C+Platz+2%2C+Th%C3%BCringer+Str.+251%2C+14770+Brandenburg+an+der+Havel",
         "is_home": false,
         "round": "",
         "ticket_url": ""
@@ -10785,7 +10813,7 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 3,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480013",
@@ -10810,7 +10838,7 @@
           "location": "Sportplatz Schwielowsee, Glindower Weg 31, 14548 Schwielowsee",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Schwielowsee%2C+Glindower+Weg+31%2C+14548+Schwielowsee",
           "points": 4,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480019",
@@ -10838,7 +10866,7 @@
           "location": "Waldstadion Niemegk, Waldstr., 14823 Niemegk",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Waldstadion+Niemegk%2C+Waldstr.%2C+14823+Niemegk",
           "points": 4,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480028",
@@ -10861,7 +10889,7 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 7,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480033",
@@ -10885,7 +10913,7 @@
           "location": "Sportplatz Golm, Kuhfortdamm 7, 14476 Golm",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Golm%2C+Kuhfortdamm+7%2C+14476+Golm",
           "points": 10,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-710089084",
@@ -10933,7 +10961,7 @@
           "location": "Sportplatz Groß Glienicke, An der Sporthalle, 14476 Potsdam",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Gro%C3%9F+Glienicke%2C+An+der+Sporthalle%2C+14476+Potsdam",
           "points": 10,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480060",
@@ -10954,7 +10982,7 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 13,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480069",
@@ -10978,7 +11006,7 @@
           "location": "Stadion des Friedens, Bergstr. 1, 14547 Beelitz",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+des+Friedens%2C+Bergstr.+1%2C+14547+Beelitz",
           "points": 16,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480084",
@@ -10998,7 +11026,7 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 16,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480090",
@@ -11016,7 +11044,7 @@
           "location": "Sportplatz Busendorf, Rädeler Weg, 14547 Beelitz",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Busendorf%2C+R%C3%A4deler+Weg%2C+14547+Beelitz",
           "points": 16,
-          "table_position": 8
+          "table_position": 5
         },
         {
           "id": "u21-610480100",
@@ -11039,7 +11067,32 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "points": 16,
-          "table_position": 8
+          "table_position": 5
+        },
+        {
+          "id": "u21-610480116",
+          "matchday": 13,
+          "date": "2026-12-06",
+          "time": "14:00",
+          "competition": "Kreisliga",
+          "home": "RSV Eintracht 1949 U21",
+          "away": "Potsdamer Kickers 94",
+          "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "away_logo": "/assets/clubs/potsdamer-kickers-94.png",
+          "result": "5:1",
+          "halftime_result": "1:1",
+          "scorers": [
+            "9. Minute – Lukas Schmidt (RSV Eintracht 1949 U21) – 1:0",
+            "45. Minute – Anton Lorenz (Potsdamer Kickers 94) – 1:1",
+            "68. Minute – Christopher Stieger (RSV Eintracht 1949 U21) – 2:1",
+            "75. Minute – Pierre Tpfer (RSV Eintracht 1949 U21) – 3:1",
+            "82. Minute – Leonard Felix Eckmiller (RSV Eintracht 1949 U21) – 4:1",
+            "84. Minute – Leon Alexander Bera (RSV Eintracht 1949 U21) – 5:1"
+          ],
+          "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
+          "points": 19,
+          "table_position": 5
         }
       ],
       "fixtures": [
@@ -11308,7 +11361,7 @@
           "away": "Potsdamer Kickers 94",
           "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
           "away_logo": "/assets/clubs/potsdamer-kickers-94.png",
-          "result": "",
+          "result": "5:1",
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "is_home": true,
@@ -13244,7 +13297,8 @@
               "time": "14:00",
               "home": "RSV Eintracht 1949 U21",
               "away": "Potsdamer Kickers 94",
-              "result": null,
+              "result": "5:1",
+              "halftime_result": "1:1",
               "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
               "matchday": 13,
               "team_fixture_id": "u21-610480116",
@@ -13665,15 +13719,15 @@
         }
       ],
       "next_game": {
-        "id": "u21-610480116",
-        "matchday": 13,
-        "date": "2026-12-06",
-        "time": "14:00",
+        "id": "u21-610480044",
+        "matchday": 14,
+        "date": "2026-12-13",
+        "time": "13:00",
         "competition": "Kreisliga",
         "home": "RSV Eintracht 1949 U21",
-        "away": "Potsdamer Kickers 94",
+        "away": "SG Bornim II",
         "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "away_logo": "/assets/clubs/potsdamer-kickers-94.png",
+        "away_logo": "/assets/clubs/sg-bornim-ii.png",
         "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
         "is_home": true,
@@ -16891,6 +16945,18 @@
           "logo_url": "/assets/clubs/fc-rot-weiss-erfurt.png"
         },
         {
+          "team": "Chemnitzer FC",
+          "played": 18,
+          "wins": 12,
+          "draws": 3,
+          "losses": 3,
+          "goals": "38:17",
+          "diff": "+21",
+          "points": 39,
+          "position": 2,
+          "logo_url": "/assets/clubs/chemnitzer-fc.png"
+        },
+        {
           "team": "Hallescher FC",
           "played": 19,
           "wins": 10,
@@ -16899,20 +16965,8 @@
           "goals": "28:16",
           "diff": "+12",
           "points": 37,
-          "position": 2,
-          "logo_url": "/assets/clubs/hallescher-fc.png"
-        },
-        {
-          "team": "Chemnitzer FC",
-          "played": 17,
-          "wins": 11,
-          "draws": 3,
-          "losses": 3,
-          "goals": "36:17",
-          "diff": "+19",
-          "points": 36,
           "position": 3,
-          "logo_url": "/assets/clubs/chemnitzer-fc.png"
+          "logo_url": "/assets/clubs/hallescher-fc.png"
         },
         {
           "team": "Greifswalder FC",
@@ -16940,13 +16994,13 @@
         },
         {
           "team": "BFC Dynamo",
-          "played": 18,
+          "played": 19,
           "wins": 9,
-          "draws": 5,
+          "draws": 6,
           "losses": 4,
-          "goals": "25:16",
+          "goals": "27:18",
           "diff": "+9",
-          "points": 32,
+          "points": 33,
           "position": 6,
           "logo_url": "/assets/clubs/bfc-dynamo.png"
         },
@@ -16963,6 +17017,18 @@
           "logo_url": "/assets/clubs/vsg-altglienicke.png"
         },
         {
+          "team": "FC Carl Zeiss Jena",
+          "played": 18,
+          "wins": 8,
+          "draws": 4,
+          "losses": 6,
+          "goals": "27:19",
+          "diff": "+8",
+          "points": 28,
+          "position": 8,
+          "logo_url": "/assets/clubs/fc-carl-zeiss-jena.png"
+        },
+        {
           "team": "1. FC Magdeburg II",
           "played": 19,
           "wins": 8,
@@ -16971,20 +17037,8 @@
           "goals": "38:37",
           "diff": "+1",
           "points": 28,
-          "position": 8,
-          "logo_url": "/assets/clubs/1-fc-magdeburg-ii.png"
-        },
-        {
-          "team": "FC Carl Zeiss Jena",
-          "played": 17,
-          "wins": 8,
-          "draws": 3,
-          "losses": 6,
-          "goals": "25:17",
-          "diff": "+8",
-          "points": 27,
           "position": 9,
-          "logo_url": "/assets/clubs/fc-carl-zeiss-jena.png"
+          "logo_url": "/assets/clubs/1-fc-magdeburg-ii.png"
         },
         {
           "team": "1. FC Lok Leipzig",
@@ -17012,37 +17066,37 @@
         },
         {
           "team": "BFC Preussen 1894",
-          "played": 17,
+          "played": 18,
           "wins": 4,
           "draws": 6,
-          "losses": 7,
-          "goals": "22:23",
-          "diff": "-1",
+          "losses": 8,
+          "goals": "22:25",
+          "diff": "-3",
           "points": 18,
           "position": 12,
           "logo_url": "/assets/clubs/bfc-preussen-1894.png"
         },
         {
           "team": "BSG Chemie Leipzig",
-          "played": 18,
+          "played": 19,
           "wins": 4,
-          "draws": 5,
+          "draws": 6,
           "losses": 9,
-          "goals": "20:28",
+          "goals": "22:30",
           "diff": "-8",
-          "points": 17,
+          "points": 18,
           "position": 13,
           "logo_url": "/assets/clubs/bsg-chemie-leipzig.jpg"
         },
         {
           "team": "SV Babelsberg 03",
-          "played": 18,
+          "played": 19,
           "wins": 4,
-          "draws": 4,
+          "draws": 5,
           "losses": 10,
-          "goals": "18:33",
+          "goals": "20:35",
           "diff": "-15",
-          "points": 16,
+          "points": 17,
           "position": 14,
           "logo_url": "/assets/clubs/sv-babelsberg-03.png"
         },
@@ -17153,17 +17207,29 @@
         {
           "position": 1,
           "team": "SV Dallgow 47",
-          "played": 11,
+          "played": 12,
           "wins": 9,
           "draws": 2,
-          "losses": 0,
-          "goals": "55:13",
-          "diff": "+42",
+          "losses": 1,
+          "goals": "56:18",
+          "diff": "+38",
           "points": 29,
           "logo_url": "/assets/clubs/sv-dallgow-47.png"
         },
         {
           "position": 2,
+          "team": "Fortuna Babelsberg II",
+          "played": 13,
+          "wins": 6,
+          "draws": 6,
+          "losses": 1,
+          "goals": "34:23",
+          "diff": "+11",
+          "points": 24,
+          "logo_url": "/assets/clubs/fortuna-babelsberg-ii.png"
+        },
+        {
+          "position": 3,
           "team": "BSG Stahl Brandenburg U23",
           "played": 13,
           "wins": 7,
@@ -17175,136 +17241,124 @@
           "logo_url": "/assets/clubs/bsg-stahl-brandenburg-u23.png"
         },
         {
-          "position": 3,
-          "team": "Fortuna Babelsberg II",
-          "played": 12,
-          "wins": 6,
-          "draws": 5,
-          "losses": 1,
-          "goals": "32:21",
-          "diff": "+11",
-          "points": 23,
-          "logo_url": "/assets/clubs/fortuna-babelsberg-ii.png"
-        },
-        {
           "position": 4,
           "team": "Bredower SV",
-          "played": 11,
-          "wins": 6,
+          "played": 12,
+          "wins": 7,
           "draws": 2,
           "losses": 3,
-          "goals": "35:22",
-          "diff": "+13",
-          "points": 20,
+          "goals": "38:24",
+          "diff": "+14",
+          "points": 23,
           "logo_url": "/assets/clubs/bredower-sv.png"
         },
         {
           "position": 5,
           "team": "SV Ziesar 31",
-          "played": 13,
-          "wins": 6,
+          "played": 14,
+          "wins": 7,
           "draws": 2,
           "losses": 5,
-          "goals": "32:25",
-          "diff": "+7",
-          "points": 20,
+          "goals": "37:26",
+          "diff": "+11",
+          "points": 23,
           "logo_url": "/assets/clubs/sv-ziesar-31.png"
         },
         {
           "position": 6,
-          "team": "FSV 95 Ketzin/​Falkenrehde",
-          "played": 11,
+          "team": "RSV Eintracht 1949 U23",
+          "played": 13,
           "wins": 5,
           "draws": 4,
-          "losses": 2,
-          "goals": "22:17",
-          "diff": "+5",
+          "losses": 4,
+          "goals": "32:28",
+          "diff": "+4",
+          "points": 19,
+          "logo_url": "/assets/clubs/rsv-eintracht-1949.png"
+        },
+        {
+          "position": 7,
+          "team": "FSV 95 Ketzin/​Falkenrehde",
+          "played": 12,
+          "wins": 5,
+          "draws": 4,
+          "losses": 3,
+          "goals": "23:19",
+          "diff": "+4",
           "points": 19,
           "logo_url": "/assets/clubs/fsv-95-ketzin-falkenrehde.png"
         },
         {
-          "position": 7,
-          "team": "SG Geltow",
-          "played": 13,
-          "wins": 4,
-          "draws": 5,
-          "losses": 4,
-          "goals": "26:36",
-          "diff": "-10",
-          "points": 17,
-          "logo_url": "/assets/clubs/sg-geltow.png"
-        },
-        {
           "position": 8,
-          "team": "RSV Eintracht 1949 U23",
-          "played": 12,
-          "wins": 4,
-          "draws": 4,
-          "losses": 4,
-          "goals": "27:28",
-          "diff": "-1",
-          "points": 16,
-          "logo_url": "/assets/clubs/rsv-eintracht-1949.png"
+          "team": "FSV Babelsberg 74 II",
+          "played": 15,
+          "wins": 6,
+          "draws": 1,
+          "losses": 8,
+          "goals": "32:37",
+          "diff": "-5",
+          "points": 19,
+          "logo_url": "/assets/clubs/fsv-babelsberg-74-ii.png"
         },
         {
           "position": 9,
+          "team": "SG Geltow",
+          "played": 14,
+          "wins": 4,
+          "draws": 6,
+          "losses": 4,
+          "goals": "28:38",
+          "diff": "-10",
+          "points": 18,
+          "logo_url": "/assets/clubs/sg-geltow.png"
+        },
+        {
+          "position": 10,
+          "team": "Brandenburger SC Süd 05 II",
+          "played": 14,
+          "wins": 5,
+          "draws": 2,
+          "losses": 7,
+          "goals": "29:42",
+          "diff": "-13",
+          "points": 17,
+          "logo_url": "/assets/clubs/brandenburger-sc-sued-05-ii.png"
+        },
+        {
+          "position": 11,
           "team": "SV Falkensee-Finkenkrug II",
-          "played": 12,
+          "played": 13,
           "wins": 5,
           "draws": 1,
-          "losses": 6,
-          "goals": "25:29",
-          "diff": "-4",
+          "losses": 7,
+          "goals": "28:33",
+          "diff": "-5",
           "points": 16,
           "logo_url": "/assets/clubs/sv-falkensee-finkenkrug-ii.png"
         },
         {
-          "position": 10,
-          "team": "FSV Babelsberg 74 II",
-          "played": 14,
-          "wins": 5,
-          "draws": 1,
-          "losses": 8,
-          "goals": "30:36",
-          "diff": "-6",
-          "points": 16,
-          "logo_url": "/assets/clubs/fsv-babelsberg-74-ii.png"
-        },
-        {
-          "position": 11,
+          "position": 12,
           "team": "SG Blau-Weiß Pessin",
-          "played": 11,
+          "played": 12,
           "wins": 3,
           "draws": 5,
-          "losses": 3,
-          "goals": "29:24",
-          "diff": "+5",
+          "losses": 4,
+          "goals": "31:27",
+          "diff": "+4",
           "points": 14,
           "logo_url": "/assets/clubs/sg-blau-weiss-pessin.png"
         },
         {
-          "position": 12,
-          "team": "SG Michendorf II",
-          "played": 12,
-          "wins": 4,
-          "draws": 2,
-          "losses": 6,
-          "goals": "13:17",
-          "diff": "-4",
-          "points": 14,
-          "logo_url": "/assets/clubs/sg-michendorf-ii.png"
-        },
-        {
           "position": 13,
-          "team": "Brandenburger SC Süd 05 II",
+          "team": "SG Michendorf II",
           "played": 13,
           "wins": 4,
           "draws": 2,
           "losses": 7,
-          "goals": "24:41",
-          "diff": "-17",
+          "goals": "13:22",
+          "diff": "-9",
           "points": 14,
-          "logo_url": "/assets/clubs/brandenburger-sc-sued-05-ii.png"
+          "logo_url": "/assets/clubs/sg-michendorf-ii.png"
         },
         {
           "position": 14,
@@ -17321,25 +17375,25 @@
         {
           "position": 15,
           "team": "UNITED TELTOW FC",
-          "played": 10,
+          "played": 11,
           "wins": 4,
           "draws": 0,
-          "losses": 6,
-          "goals": "21:31",
-          "diff": "-10",
+          "losses": 7,
+          "goals": "22:36",
+          "diff": "-14",
           "points": 12,
           "logo_url": "/assets/clubs/united-teltow-fc.png"
         },
         {
           "position": 16,
           "team": "SG Eintracht Friesack",
-          "played": 12,
-          "wins": 1,
+          "played": 13,
+          "wins": 2,
           "draws": 1,
           "losses": 10,
-          "goals": "12:36",
-          "diff": "-24",
-          "points": 4,
+          "goals": "16:39",
+          "diff": "-23",
+          "points": 7,
           "logo_url": "/assets/clubs/sg-eintracht-friesack.png"
         }
       ]
@@ -17364,42 +17418,54 @@
         },
         {
           "position": 2,
-          "team": "Potsdamer Kickers 94",
+          "team": "SG Blau-Weiß Beelitz",
           "played": 13,
           "wins": 10,
+          "draws": 1,
+          "losses": 2,
+          "goals": "50:20",
+          "diff": "+30",
+          "points": 31,
+          "logo_url": "/assets/clubs/sg-blau-weiss-beelitz.png"
+        },
+        {
+          "position": 3,
+          "team": "Potsdamer Kickers 94",
+          "played": 14,
+          "wins": 10,
           "draws": 0,
-          "losses": 3,
-          "goals": "35:22",
-          "diff": "+13",
+          "losses": 4,
+          "goals": "36:27",
+          "diff": "+9",
           "points": 30,
           "logo_url": "/assets/clubs/potsdamer-kickers-94.png"
         },
         {
-          "position": 3,
-          "team": "SG Blau-Weiß Beelitz",
-          "played": 12,
-          "wins": 9,
-          "draws": 1,
-          "losses": 2,
-          "goals": "46:20",
-          "diff": "+26",
-          "points": 28,
-          "logo_url": "/assets/clubs/sg-blau-weiss-beelitz.png"
-        },
-        {
           "position": 4,
           "team": "FV Turbine Potsdam 55",
-          "played": 13,
+          "played": 14,
           "wins": 7,
           "draws": 2,
-          "losses": 4,
-          "goals": "28:24",
-          "diff": "+4",
+          "losses": 5,
+          "goals": "28:27",
+          "diff": "+1",
           "points": 23,
           "logo_url": "/assets/clubs/fv-turbine-potsdam-55.png"
         },
         {
           "position": 5,
+          "team": "RSV Eintracht 1949 U21",
+          "played": 12,
+          "wins": 6,
+          "draws": 1,
+          "losses": 5,
+          "goals": "32:25",
+          "diff": "+7",
+          "points": 19,
+          "logo_url": "/assets/clubs/rsv-eintracht-1949.png"
+        },
+        {
+          "position": 6,
           "team": "SG Grün-Weiß Golm II",
           "played": 12,
           "wins": 6,
@@ -17411,19 +17477,31 @@
           "logo_url": "/assets/clubs/sg-gruen-weiss-golm-ii.png"
         },
         {
-          "position": 6,
+          "position": 7,
           "team": "Caputher SV",
-          "played": 10,
+          "played": 11,
           "wins": 5,
           "draws": 2,
-          "losses": 3,
-          "goals": "30:22",
-          "diff": "+8",
+          "losses": 4,
+          "goals": "31:26",
+          "diff": "+5",
           "points": 17,
           "logo_url": "/assets/clubs/caputher-sv.png"
         },
         {
-          "position": 7,
+          "position": 8,
+          "team": "SV 05 Rehbrücke",
+          "played": 14,
+          "wins": 5,
+          "draws": 2,
+          "losses": 7,
+          "goals": "34:34",
+          "diff": "0",
+          "points": 17,
+          "logo_url": "/assets/clubs/sv-05-rehbruecke.png"
+        },
+        {
+          "position": 9,
           "team": "SV Viktoria Potsdam II",
           "played": 10,
           "wins": 5,
@@ -17435,19 +17513,19 @@
           "logo_url": "/assets/clubs/sv-viktoria-potsdam-ii.png"
         },
         {
-          "position": 8,
-          "team": "RSV Eintracht 1949 U21",
-          "played": 11,
+          "position": 10,
+          "team": "FSV Brück",
+          "played": 12,
           "wins": 5,
-          "draws": 1,
-          "losses": 5,
-          "goals": "27:24",
-          "diff": "+3",
-          "points": 16,
-          "logo_url": "/assets/clubs/rsv-eintracht-1949.png"
+          "draws": 0,
+          "losses": 7,
+          "goals": "28:24",
+          "diff": "+4",
+          "points": 15,
+          "logo_url": "/assets/clubs/fsv-brueck.png"
         },
         {
-          "position": 9,
+          "position": 11,
           "team": "FSV Grün-Weiß Niemegk",
           "played": 13,
           "wins": 4,
@@ -17459,86 +17537,62 @@
           "logo_url": "/assets/clubs/fsv-gruen-weiss-niemegk.png"
         },
         {
-          "position": 10,
+          "position": 12,
           "team": "ESV Lok Seddin",
-          "played": 12,
+          "played": 13,
           "wins": 5,
           "draws": 0,
-          "losses": 7,
-          "goals": "22:34",
-          "diff": "-12",
+          "losses": 8,
+          "goals": "22:37",
+          "diff": "-15",
           "points": 15,
           "logo_url": "/assets/clubs/esv-lok-seddin.png"
         },
         {
-          "position": 11,
-          "team": "SV 05 Rehbrücke",
-          "played": 13,
-          "wins": 4,
-          "draws": 2,
-          "losses": 7,
-          "goals": "30:33",
-          "diff": "-3",
-          "points": 14,
-          "logo_url": "/assets/clubs/sv-05-rehbruecke.png"
-        },
-        {
-          "position": 12,
-          "team": "FSV Brück",
-          "played": 11,
-          "wins": 4,
-          "draws": 0,
-          "losses": 7,
-          "goals": "25:24",
-          "diff": "+1",
-          "points": 12,
-          "logo_url": "/assets/clubs/fsv-brueck.png"
-        },
-        {
           "position": 13,
-          "team": "SV 1948 Ferch",
+          "team": "SV 71 Busendorf",
           "played": 12,
           "wins": 3,
-          "draws": 1,
-          "losses": 8,
-          "goals": "21:37",
+          "draws": 2,
+          "losses": 7,
+          "goals": "20:35",
+          "diff": "-15",
+          "points": 11,
+          "logo_url": "/assets/clubs/sv-71-busendorf.png"
+        },
+        {
+          "position": 14,
+          "team": "Teltower FV 1913 II",
+          "played": 14,
+          "wins": 3,
+          "draws": 2,
+          "losses": 9,
+          "goals": "23:39",
           "diff": "-16",
+          "points": 11,
+          "logo_url": "/assets/clubs/teltower-fv-1913-ii.png"
+        },
+        {
+          "position": 15,
+          "team": "SV 1948 Ferch",
+          "played": 13,
+          "wins": 3,
+          "draws": 1,
+          "losses": 9,
+          "goals": "21:41",
+          "diff": "-20",
           "points": 10,
           "logo_url": "/assets/clubs/sv-1948-ferch.png"
         },
         {
-          "position": 14,
-          "team": "SV 71 Busendorf",
-          "played": 11,
-          "wins": 2,
-          "draws": 2,
-          "losses": 7,
-          "goals": "17:35",
-          "diff": "-18",
-          "points": 8,
-          "logo_url": "/assets/clubs/sv-71-busendorf.png"
-        },
-        {
-          "position": 15,
-          "team": "Teltower FV 1913 II",
-          "played": 13,
-          "wins": 2,
-          "draws": 2,
-          "losses": 9,
-          "goals": "18:37",
-          "diff": "-19",
-          "points": 8,
-          "logo_url": "/assets/clubs/teltower-fv-1913-ii.png"
-        },
-        {
           "position": 16,
           "team": "SG Bornim II",
-          "played": 11,
+          "played": 12,
           "wins": 2,
           "draws": 1,
-          "losses": 8,
-          "goals": "13:39",
-          "diff": "-26",
+          "losses": 9,
+          "goals": "15:44",
+          "diff": "-29",
           "points": 7,
           "logo_url": "/assets/clubs/sg-bornim-ii.png"
         }

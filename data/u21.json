@@ -332,7 +332,17 @@
       "source_url": "https://www.fussball.de/spiel/rsv-eintracht-1949-u21-potsdamer-kickers-94/-/spiel/031D5U7E6S000000VS5489BTVUS470OH",
       "match_number": "610480116",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000008KVV0AG08LVUPGND5I"
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000008KVV0AG08LVUPGND5I",
+      "result": "5:1",
+      "halftime_result": "1:1",
+      "scorers": [
+        "9. Minute – Lukas Schmidt (RSV Eintracht 1949 U21) – 1:0",
+        "45. Minute – Anton Lorenz (Potsdamer Kickers 94) – 1:1",
+        "68. Minute – Christopher Stieger (RSV Eintracht 1949 U21) – 2:1",
+        "75. Minute – Pierre Tpfer (RSV Eintracht 1949 U21) – 3:1",
+        "82. Minute – Leonard Felix Eckmiller (RSV Eintracht 1949 U21) – 4:1",
+        "84. Minute – Leon Alexander Bera (RSV Eintracht 1949 U21) – 5:1"
+      ]
     },
     {
       "id": "u21-610480044",

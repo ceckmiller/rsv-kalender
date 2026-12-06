@@ -2205,7 +2205,8 @@
           "time": "13:00",
           "home": "BFC Preussen 1894",
           "away": "Chemnitzer FC",
-          "result": null,
+          "result": "0:2",
+          "halftime_result": null,
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27"
@@ -2216,7 +2217,8 @@
           "time": "14:00",
           "home": "FC Carl Zeiss Jena",
           "away": "SV Babelsberg 03",
-          "result": null,
+          "result": "2:2",
+          "halftime_result": null,
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27"
@@ -2227,7 +2229,8 @@
           "time": "14:00",
           "home": "BSG Chemie Leipzig",
           "away": "BFC Dynamo",
-          "result": null,
+          "result": "2:2",
+          "halftime_result": null,
           "location": "",
           "matchday": 19,
           "competition": "Regionalliga Nordost 2026/27"
