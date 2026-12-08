@@ -309,19 +309,6 @@
       ]
     },
     {
-      "id": "u21-610480111",
-      "date": "2026-11-29",
-      "time": "15:30",
-      "home": "SV 05 Rehbrücke",
-      "away": "RSV Eintracht 1949 U21",
-      "competition": "Kreisliga 2026/27",
-      "location": "Sportplatz Rehbrücke, Kunstrasenplatz, Andersenweg, 14558 Nuthetal",
-      "source_url": "https://www.fussball.de/spiel/sv-05-rehbruecke-rsv-eintracht-1949-u21/-/spiel/031D5U7EHS000000VS5489BTVUS470OH",
-      "match_number": "610480111",
-      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000007CVV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I"
-    },
-    {
       "id": "u21-610480116",
       "date": "2026-12-06",
       "time": "14:00",
@@ -357,6 +344,19 @@
       "match_number": "610480044",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000007LVV0AG08LVUPGND5I"
+    },
+    {
+      "id": "u21-610480111",
+      "date": "2027-02-14",
+      "time": "15:30",
+      "home": "SV 05 Rehbrücke",
+      "away": "RSV Eintracht 1949 U21",
+      "competition": "Kreisliga 2026/27",
+      "location": "Sportplatz Rehbrücke, Kunstrasenplatz, Andersenweg, 14558 Nuthetal",
+      "source_url": "https://www.fussball.de/spiel/sv-05-rehbruecke-rsv-eintracht-1949-u21/-/spiel/031D5U7EHS000000VS5489BTVUS470OH",
+      "match_number": "610480111",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000007CVV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I"
     },
     {
       "id": "u21-610480122",

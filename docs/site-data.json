@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:33:43.535358+01:00",
+  "generated_at": "2026-12-08T04:01:23.825118+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -102,7 +102,7 @@
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Preussen-Stadion+NR1%2C+Malteserstr.+24%2C+12249+Berlin",
           "points": 4,
           "table_position": 18,
-          "attendance": null,
+          "attendance": 318,
           "referee": "Benjamin Strebinger",
           "youtube_url": "https://www.youtube.com/results?search_query=RSV+Eintracht+1949+FSV+63+Luckenwalde+OSTSPORT.TV",
           "report_url": "https://datencenter.dfb.de/datencenter/regionalliga-nordost/2026-2027/2-spieltag/rsv-eintracht-1949-fsv-63-luckenwalde-2426001"
@@ -11071,7 +11071,7 @@
         },
         {
           "id": "u21-610480116",
-          "matchday": 13,
+          "matchday": 12,
           "date": "2026-12-06",
           "time": "14:00",
           "competition": "Kreisliga",
@@ -11335,25 +11335,8 @@
           "ticket_url": ""
         },
         {
-          "id": "u21-610480111",
-          "matchday": 12,
-          "date": "2026-11-29",
-          "time": "15:30",
-          "competition": "Kreisliga",
-          "home": "SV 05 Rehbrücke",
-          "away": "RSV Eintracht 1949 U21",
-          "home_logo": "/assets/clubs/sv-05-rehbruecke.png",
-          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-          "result": "",
-          "location": "Sportplatz Rehbrücke, Kunstrasenplatz, Andersenweg, 14558 Nuthetal",
-          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Rehbr%C3%BCcke%2C+Kunstrasenplatz%2C+Andersenweg%2C+14558+Nuthetal",
-          "is_home": false,
-          "round": "",
-          "ticket_url": ""
-        },
-        {
           "id": "u21-610480116",
-          "matchday": 13,
+          "matchday": 12,
           "date": "2026-12-06",
           "time": "14:00",
           "competition": "Kreisliga",
@@ -11370,7 +11353,7 @@
         },
         {
           "id": "u21-610480044",
-          "matchday": 14,
+          "matchday": 13,
           "date": "2026-12-13",
           "time": "13:00",
           "competition": "Kreisliga",
@@ -11382,6 +11365,23 @@
           "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
           "is_home": true,
+          "round": "",
+          "ticket_url": ""
+        },
+        {
+          "id": "u21-610480111",
+          "matchday": 14,
+          "date": "2027-02-14",
+          "time": "15:30",
+          "competition": "Kreisliga",
+          "home": "SV 05 Rehbrücke",
+          "away": "RSV Eintracht 1949 U21",
+          "home_logo": "/assets/clubs/sv-05-rehbruecke.png",
+          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "result": "",
+          "location": "Sportplatz Rehbrücke, Kunstrasenplatz, Andersenweg, 14558 Nuthetal",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Rehbr%C3%BCcke%2C+Kunstrasenplatz%2C+Andersenweg%2C+14558+Nuthetal",
+          "is_home": false,
           "round": "",
           "ticket_url": ""
         },
@@ -13268,30 +13268,6 @@
           "round": "12",
           "matches": [
             {
-              "id": "u21-610480111",
-              "date": "2026-11-29",
-              "time": "15:30",
-              "home": "SV 05 Rehbrücke",
-              "away": "RSV Eintracht 1949 U21",
-              "result": null,
-              "location": "Sportplatz Rehbrücke, Kunstrasenplatz, Andersenweg, 14558 Nuthetal",
-              "matchday": 12,
-              "team_fixture_id": "u21-610480111",
-              "home_logo": "/assets/clubs/sv-05-rehbruecke.png",
-              "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
-            }
-          ],
-          "date": "2026-11-29",
-          "date_end": "2026-11-29"
-        },
-        {
-          "id": "league:Kreisliga:13",
-          "kind": "league",
-          "title": "13. Spieltag Kreisliga",
-          "competition": "Kreisliga",
-          "round": "13",
-          "matches": [
-            {
               "id": "u21-610480116",
               "date": "2026-12-06",
               "time": "14:00",
@@ -13300,7 +13276,7 @@
               "result": "5:1",
               "halftime_result": "1:1",
               "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
-              "matchday": 13,
+              "matchday": 12,
               "team_fixture_id": "u21-610480116",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
               "away_logo": "/assets/clubs/potsdamer-kickers-94.png"
@@ -13310,11 +13286,11 @@
           "date_end": "2026-12-06"
         },
         {
-          "id": "league:Kreisliga:14",
+          "id": "league:Kreisliga:13",
           "kind": "league",
-          "title": "14. Spieltag Kreisliga",
+          "title": "13. Spieltag Kreisliga",
           "competition": "Kreisliga",
-          "round": "14",
+          "round": "13",
           "matches": [
             {
               "id": "u21-610480044",
@@ -13324,7 +13300,7 @@
               "away": "SG Bornim II",
               "result": null,
               "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
-              "matchday": 14,
+              "matchday": 13,
               "team_fixture_id": "u21-610480044",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
               "away_logo": "/assets/clubs/sg-bornim-ii.png"
@@ -13332,6 +13308,30 @@
           ],
           "date": "2026-12-13",
           "date_end": "2026-12-13"
+        },
+        {
+          "id": "league:Kreisliga:14",
+          "kind": "league",
+          "title": "14. Spieltag Kreisliga",
+          "competition": "Kreisliga",
+          "round": "14",
+          "matches": [
+            {
+              "id": "u21-610480111",
+              "date": "2027-02-14",
+              "time": "15:30",
+              "home": "SV 05 Rehbrücke",
+              "away": "RSV Eintracht 1949 U21",
+              "result": null,
+              "location": "Sportplatz Rehbrücke, Kunstrasenplatz, Andersenweg, 14558 Nuthetal",
+              "matchday": 14,
+              "team_fixture_id": "u21-610480111",
+              "home_logo": "/assets/clubs/sv-05-rehbruecke.png",
+              "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
+            }
+          ],
+          "date": "2027-02-14",
+          "date_end": "2027-02-14"
         },
         {
           "id": "league:Kreisliga:15",
@@ -13720,7 +13720,7 @@
       ],
       "next_game": {
         "id": "u21-610480044",
-        "matchday": 14,
+        "matchday": 13,
         "date": "2026-12-13",
         "time": "13:00",
         "competition": "Kreisliga",
@@ -17200,7 +17200,7 @@
     },
     "u23": {
       "competition": "Kreisoberliga",
-      "updated_at": "Offizielle Tabelle · Stand: 07.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 08.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u23-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBRREG000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17400,7 +17400,7 @@
     },
     "u21": {
       "competition": "Kreisliga",
-      "updated_at": "Offizielle Tabelle · Stand: 07.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 08.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u21-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIDHKSO000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17600,7 +17600,7 @@
     },
     "u19": {
       "competition": "Regionalliga",
-      "updated_at": "Offizielle Tabelle · Stand: 07.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 08.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u19-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBBD8K000000VTVG0001VTR8C1K7",
       "rows": [

@@ -123,7 +123,8 @@
       "match_number": "690047017",
       "location_source": "https://www.fussball.de/spiel/rsv-eintracht-1949-fsv-63-luckenwalde/-/spiel/031DEIBTOS000000VS5489BUVUR5FS5A",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000037VV0AG08LVUPGND5I"
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000037VV0AG08LVUPGND5I",
+      "attendance": 318
     },
     {
       "id": "rl-03",
