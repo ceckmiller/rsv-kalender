@@ -483,6 +483,17 @@
       },
       {
         "position": 7,
+        "team": "FSV Grün-Weiß Niemegk",
+        "played": 14,
+        "wins": 5,
+        "draws": 3,
+        "losses": 6,
+        "goals": "38:41",
+        "diff": "-3",
+        "points": 18
+      },
+      {
+        "position": 8,
         "team": "Caputher SV",
         "played": 11,
         "wins": 5,
@@ -493,7 +504,7 @@
         "points": 17
       },
       {
-        "position": 8,
+        "position": 9,
         "team": "SV 05 Rehbrücke",
         "played": 14,
         "wins": 5,
@@ -504,7 +515,7 @@
         "points": 17
       },
       {
-        "position": 9,
+        "position": 10,
         "team": "SV Viktoria Potsdam II",
         "played": 10,
         "wins": 5,
@@ -515,7 +526,7 @@
         "points": 16
       },
       {
-        "position": 10,
+        "position": 11,
         "team": "FSV Brück",
         "played": 12,
         "wins": 5,
@@ -523,17 +534,6 @@
         "losses": 7,
         "goals": "28:24",
         "diff": "+4",
-        "points": 15
-      },
-      {
-        "position": 11,
-        "team": "FSV Grün-Weiß Niemegk",
-        "played": 13,
-        "wins": 4,
-        "draws": 3,
-        "losses": 6,
-        "goals": "36:41",
-        "diff": "-5",
         "points": 15
       },
       {
@@ -583,12 +583,12 @@
       {
         "position": 16,
         "team": "SG Bornim II",
-        "played": 12,
+        "played": 13,
         "wins": 2,
         "draws": 1,
-        "losses": 9,
-        "goals": "15:44",
-        "diff": "-29",
+        "losses": 10,
+        "goals": "15:46",
+        "diff": "-31",
         "points": 7
       }
     ]
