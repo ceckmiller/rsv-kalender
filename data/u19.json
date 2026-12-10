@@ -455,6 +455,19 @@
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000008AVV0AG08LVUPGND5I"
     },
     {
+      "id": "u19-690002067",
+      "date": "2027-01-17",
+      "time": "11:30",
+      "home": "RSV Eintracht 1949 U19",
+      "away": "SV 1908 Grün-Weiss Ahrensfelde U19",
+      "competition": "Regionalfreundschaftsspiele 2026/27",
+      "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+      "source_url": "https://www.fussball.de/spiel/rsv-eintracht-1949-u19-sv-1908-gruen-weiss-ahrensfelde-u19/-/spiel/032V438E3O000000VS5489BUVSA3K24A",
+      "match_number": "690002067",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBJO00002FVV0AG08LVUPGND5I"
+    },
+    {
       "id": "u19-690002062",
       "date": "2027-01-23",
       "time": "11:30",

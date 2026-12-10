@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:47:07.607571+01:00",
+  "generated_at": "2026-12-10T05:10:45.945695+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -5581,6 +5581,19 @@
               "away_logo": "/assets/clubs/fc-carl-zeiss-jena.png"
             },
             {
+              "id": "rl-md20-29a66406f2ab",
+              "date": "",
+              "time": "",
+              "home": "SV Tasmania Berlin",
+              "away": "FC Rot-Weiß Erfurt",
+              "result": null,
+              "location": "",
+              "matchday": 20,
+              "competition": "Regionalliga Nordost 2026/27",
+              "home_logo": "/assets/clubs/sv-tasmania-berlin.png",
+              "away_logo": "/assets/clubs/fc-rot-weiss-erfurt.png"
+            },
+            {
               "id": "rl-md20-118a5c510377",
               "date": "2026-12-11",
               "time": "18:00",
@@ -5657,19 +5670,6 @@
               "competition": "Regionalliga Nordost 2026/27",
               "home_logo": "/assets/clubs/hallescher-fc.png",
               "away_logo": "/assets/clubs/bsg-chemie-leipzig.jpg"
-            },
-            {
-              "id": "rl-md20-6f596f1199a2",
-              "date": "2026-12-13",
-              "time": "14:00",
-              "home": "SV Tasmania Berlin",
-              "away": "FC Rot-Weiß Erfurt",
-              "result": null,
-              "location": "",
-              "matchday": 20,
-              "competition": "Regionalliga Nordost 2026/27",
-              "home_logo": "/assets/clubs/sv-tasmania-berlin.png",
-              "away_logo": "/assets/clubs/fc-rot-weiss-erfurt.png"
             },
             {
               "id": "rl-md20-7b3cfe5b8fd7",
@@ -14557,6 +14557,23 @@
           "ticket_url": ""
         },
         {
+          "id": "u19-690002067",
+          "matchday": null,
+          "date": "2027-01-17",
+          "time": "11:30",
+          "competition": "Regionalfreundschaftsspiele",
+          "home": "RSV Eintracht 1949 U19",
+          "away": "SV 1908 Grün-Weiss Ahrensfelde U19",
+          "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "away_logo": "/assets/clubs/sv-1908-gruen-weiss-ahrensfelde-u19.png",
+          "result": "",
+          "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
+          "is_home": true,
+          "round": "",
+          "ticket_url": ""
+        },
+        {
           "id": "u19-690002062",
           "matchday": null,
           "date": "2027-01-23",
@@ -15995,6 +16012,29 @@
           "date_end": "2026-12-13"
         },
         {
+          "id": "game:u19-690002067",
+          "kind": "game",
+          "title": "Regionalfreundschaftsspiele",
+          "competition": "Regionalfreundschaftsspiele",
+          "matches": [
+            {
+              "id": "u19-690002067",
+              "date": "2027-01-17",
+              "time": "11:30",
+              "home": "RSV Eintracht 1949 U19",
+              "away": "SV 1908 Grün-Weiss Ahrensfelde U19",
+              "result": null,
+              "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+              "matchday": null,
+              "team_fixture_id": "u19-690002067",
+              "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+              "away_logo": "/assets/clubs/sv-1908-gruen-weiss-ahrensfelde-u19.png"
+            }
+          ],
+          "date": "2027-01-17",
+          "date_end": "2027-01-17"
+        },
+        {
           "id": "game:u19-690002062",
           "kind": "game",
           "title": "Regionalfreundschaftsspiele",
@@ -17200,7 +17240,7 @@
     },
     "u23": {
       "competition": "Kreisoberliga",
-      "updated_at": "Offizielle Tabelle · Stand: 09.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 10.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u23-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBRREG000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17400,7 +17440,7 @@
     },
     "u21": {
       "competition": "Kreisliga",
-      "updated_at": "Offizielle Tabelle · Stand: 09.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 10.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u21-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIDHKSO000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17600,7 +17640,7 @@
     },
     "u19": {
       "competition": "Regionalliga",
-      "updated_at": "Offizielle Tabelle · Stand: 09.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 10.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u19-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBBD8K000000VTVG0001VTR8C1K7",
       "rows": [
