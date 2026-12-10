@@ -2289,7 +2289,7 @@
           "competition": "Regionalliga Nordost 2026/27"
         },
         {
-          "id": "rl-md20-a0d5d1289b41",
+          "id": "rl-md20-1743721e812b",
           "date": "2026-12-12",
           "time": "13:00",
           "home": "RSV Eintracht 1949",
@@ -2334,9 +2334,9 @@
           "competition": "Regionalliga Nordost 2026/27"
         },
         {
-          "id": "rl-md20-7b3cfe5b8fd7",
-          "date": "2026-12-13",
-          "time": "14:00",
+          "id": "rl-md20-dd9eb9451794",
+          "date": "",
+          "time": "",
           "home": "VSG Altglienicke",
           "away": "SV Babelsberg 03",
           "result": null,
@@ -7553,7 +7553,7 @@
           "location": "",
           "matchday": null,
           "competition": "Landespokal Brandenburg 2026/27",
-          "home_logo": "https://www.fussball.de/static/layout/fbde2/por/9.0.1.1/images/components/team/placeholder_team_image_44x44.png",
+          "home_logo": "https://www.fussball.de/static/layout/fbde2/por/9.1.0.1/images/components/team/placeholder_team_image_44x44.png",
           "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000007NVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004250",
           "source_url": "https://www.fussball.de/spiel/werderaner-fc-viktoria-1920/-/spiel/032K4N9CN8000000VS5489BTVSIO88SN"
         }
