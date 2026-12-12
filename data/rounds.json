@@ -2310,7 +2310,8 @@
           "time": "14:00",
           "home": "FSV 63 Luckenwalde",
           "away": "1. FC Magdeburg II",
-          "result": null,
+          "result": "5:1",
+          "halftime_result": null,
           "location": "",
           "matchday": 20,
           "competition": "Regionalliga Nordost 2026/27"
@@ -2321,7 +2322,8 @@
           "time": "16:00",
           "home": "Hallescher FC",
           "away": "BSG Chemie Leipzig",
-          "result": null,
+          "result": "1:0",
+          "halftime_result": null,
           "location": "",
           "matchday": 20,
           "competition": "Regionalliga Nordost 2026/27"
@@ -7184,7 +7186,7 @@
           "source_url": "https://www.fussball.de/spiel/rsv-eintracht-1949-u19-fc-bayern-muenchen/-/spiel/031BSD7IIK000000VS5489BTVUS470OH"
         },
         {
-          "id": "cup-tsg-wieseck-tsv-1860-muenchen",
+          "id": "cup-tsg-wieseck-1-tsv-1860-muenchen",
           "date": "2026-08-02",
           "time": "11:00",
           "home": "TSG Wieseck",
@@ -7196,7 +7198,7 @@
           "competition": "DFB-Pokal 2026/27",
           "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GN9IO0000A0VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004010",
           "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNHAK00000KVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004010",
-          "source_url": "https://www.fussball.de/spiel/tsg-wieseck-tsv-1860-muenchen/-/spiel/031BSD7IK4000000VS5489BTVUS470OH"
+          "source_url": "https://www.fussball.de/spiel/tsg-wieseck-1-tsv-1860-muenchen/-/spiel/031BSD7IK4000000VS5489BTVUS470OH"
         },
         {
           "id": "cup-1-fsv-mainz-05-u19-fc-augsburg",

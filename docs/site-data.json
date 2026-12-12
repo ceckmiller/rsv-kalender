@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:22:33.915622+01:00",
+  "generated_at": "2026-12-12T20:38:48.585250+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -5668,7 +5668,8 @@
               "time": "14:00",
               "home": "FSV 63 Luckenwalde",
               "away": "1. FC Magdeburg II",
-              "result": null,
+              "result": "5:1",
+              "halftime_result": null,
               "location": "",
               "matchday": 20,
               "competition": "Regionalliga Nordost 2026/27",
@@ -5681,7 +5682,8 @@
               "time": "16:00",
               "home": "Hallescher FC",
               "away": "BSG Chemie Leipzig",
-              "result": null,
+              "result": "1:0",
+              "halftime_result": null,
               "location": "",
               "matchday": 20,
               "competition": "Regionalliga Nordost 2026/27",
@@ -15292,7 +15294,7 @@
               "source_url": "https://www.fussball.de/spiel/sv-roedinghausen-fc-schalke-04-u18-u19/-/spiel/031BSD7HO0000000VS5489BTVUS470OH"
             },
             {
-              "id": "cup-tsg-wieseck-tsv-1860-muenchen",
+              "id": "cup-tsg-wieseck-1-tsv-1860-muenchen",
               "date": "2026-08-02",
               "time": "11:00",
               "home": "TSG Wieseck",
@@ -15304,7 +15306,7 @@
               "competition": "DFB-Pokal 2026/27",
               "home_logo": "/assets/clubs/tsg-wieseck.png",
               "away_logo": "/assets/clubs/tsv-1860-muenchen.png",
-              "source_url": "https://www.fussball.de/spiel/tsg-wieseck-tsv-1860-muenchen/-/spiel/031BSD7IK4000000VS5489BTVUS470OH"
+              "source_url": "https://www.fussball.de/spiel/tsg-wieseck-1-tsv-1860-muenchen/-/spiel/031BSD7IK4000000VS5489BTVUS470OH"
             },
             {
               "id": "cup-vfl-bochum-1848-1-fc-koeln-u19",
@@ -16865,7 +16867,7 @@
           "away": "SV Darmstadt 98",
           "home_logo": "/assets/clubs/hertha-bsc.png",
           "away_logo": "/assets/clubs/sv-darmstadt-98.png",
-          "result": "",
+          "result": "1:1",
           "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Olympiastadion%2C+Olympischer+Platz+3%2C+14053+Berlin",
           "is_home": true,
@@ -17024,22 +17026,39 @@
           "is_home": false,
           "round": "",
           "ticket_url": ""
+        },
+        {
+          "id": "u21-890001220",
+          "matchday": 21,
+          "date": "2027-03-07",
+          "time": "13:30",
+          "competition": "2.Bundesliga",
+          "home": "Hertha BSC",
+          "away": "Holstein Kiel",
+          "home_logo": "/assets/clubs/hertha-bsc.png",
+          "away_logo": "/assets/clubs/holstein-kiel.png",
+          "result": "",
+          "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Olympiastadion%2C+Olympischer+Platz+3%2C+14053+Berlin",
+          "is_home": true,
+          "round": "",
+          "ticket_url": ""
         }
       ],
       "next_game": {
-        "id": "u21-890001127",
-        "matchday": 11,
-        "date": "2026-12-12",
+        "id": "u21-890001137",
+        "matchday": 12,
+        "date": "2026-12-19",
         "time": "13:00",
         "competition": "2.Bundesliga",
-        "home": "Hertha BSC",
-        "away": "SV Darmstadt 98",
-        "home_logo": "/assets/clubs/hertha-bsc.png",
-        "away_logo": "/assets/clubs/sv-darmstadt-98.png",
+        "home": "FC St. Pauli",
+        "away": "Hertha BSC",
+        "home_logo": "/assets/clubs/fc-st-pauli.png",
+        "away_logo": "/assets/clubs/hertha-bsc.png",
         "result": "",
-        "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Olympiastadion%2C+Olympischer+Platz+3%2C+14053+Berlin",
-        "is_home": true,
+        "location": "Millerntor-Stadion, Harald-Stender-Platz 1, 20359 Hamburg",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Millerntor-Stadion%2C+Harald-Stender-Platz+1%2C+20359+Hamburg",
+        "is_home": false,
         "round": "",
         "ticket_url": ""
       }
@@ -17075,6 +17094,18 @@
           "logo_url": "/assets/clubs/chemnitzer-fc.png"
         },
         {
+          "team": "Hallescher FC",
+          "played": 20,
+          "wins": 11,
+          "draws": 7,
+          "losses": 2,
+          "goals": "29:16",
+          "diff": "+13",
+          "points": 40,
+          "position": 3,
+          "logo_url": "/assets/clubs/hallescher-fc.png"
+        },
+        {
           "team": "Greifswalder FC",
           "played": 20,
           "wins": 11,
@@ -17083,20 +17114,8 @@
           "goals": "44:26",
           "diff": "+18",
           "points": 38,
-          "position": 3,
-          "logo_url": "/assets/clubs/greifswalder-fc.png"
-        },
-        {
-          "team": "Hallescher FC",
-          "played": 19,
-          "wins": 10,
-          "draws": 7,
-          "losses": 2,
-          "goals": "28:16",
-          "diff": "+12",
-          "points": 37,
           "position": 4,
-          "logo_url": "/assets/clubs/hallescher-fc.png"
+          "logo_url": "/assets/clubs/greifswalder-fc.png"
         },
         {
           "team": "Erzgebirge Aue",
@@ -17160,12 +17179,12 @@
         },
         {
           "team": "1. FC Magdeburg II",
-          "played": 19,
+          "played": 20,
           "wins": 8,
           "draws": 4,
-          "losses": 7,
-          "goals": "38:37",
-          "diff": "+1",
+          "losses": 8,
+          "goals": "39:42",
+          "diff": "-3",
           "points": 28,
           "position": 10,
           "logo_url": "/assets/clubs/1-fc-magdeburg-ii.png"
@@ -17196,12 +17215,12 @@
         },
         {
           "team": "BSG Chemie Leipzig",
-          "played": 19,
+          "played": 20,
           "wins": 4,
           "draws": 6,
-          "losses": 9,
-          "goals": "22:30",
-          "diff": "-8",
+          "losses": 10,
+          "goals": "22:31",
+          "diff": "-9",
           "points": 18,
           "position": 13,
           "logo_url": "/assets/clubs/bsg-chemie-leipzig.jpg"
@@ -17219,6 +17238,18 @@
           "logo_url": "/assets/clubs/sv-babelsberg-03.png"
         },
         {
+          "team": "FSV 63 Luckenwalde",
+          "played": 20,
+          "wins": 4,
+          "draws": 2,
+          "losses": 14,
+          "goals": "24:43",
+          "diff": "-19",
+          "points": 14,
+          "position": 15,
+          "logo_url": "/assets/clubs/fsv-63-luckenwalde.png"
+        },
+        {
           "team": "Hertha BSC II",
           "played": 18,
           "wins": 2,
@@ -17227,7 +17258,7 @@
           "goals": "19:37",
           "diff": "-18",
           "points": 13,
-          "position": 15,
+          "position": 16,
           "logo_url": "/assets/clubs/hertha-bsc-ii.png"
         },
         {
@@ -17239,20 +17270,8 @@
           "goals": "28:58",
           "diff": "-30",
           "points": 12,
-          "position": 16,
-          "logo_url": "/assets/clubs/sv-tasmania-berlin.png"
-        },
-        {
-          "team": "FSV 63 Luckenwalde",
-          "played": 19,
-          "wins": 3,
-          "draws": 2,
-          "losses": 14,
-          "goals": "19:42",
-          "diff": "-23",
-          "points": 11,
           "position": 17,
-          "logo_url": "/assets/clubs/fsv-63-luckenwalde.png"
+          "logo_url": "/assets/clubs/sv-tasmania-berlin.png"
         },
         {
           "team": "RSV Eintracht 1949",
@@ -17409,12 +17428,12 @@
         {
           "position": 8,
           "team": "FSV Babelsberg 74 II",
-          "played": 15,
+          "played": 16,
           "wins": 6,
           "draws": 1,
-          "losses": 8,
-          "goals": "32:37",
-          "diff": "-5",
+          "losses": 9,
+          "goals": "34:41",
+          "diff": "-7",
           "points": 19,
           "logo_url": "/assets/clubs/fsv-babelsberg-74-ii.png"
         },
@@ -17505,13 +17524,13 @@
         {
           "position": 16,
           "team": "SG Eintracht Friesack",
-          "played": 13,
-          "wins": 2,
+          "played": 14,
+          "wins": 3,
           "draws": 1,
           "losses": 10,
-          "goals": "16:39",
-          "diff": "-23",
-          "points": 7,
+          "goals": "20:41",
+          "diff": "-21",
+          "points": 10,
           "logo_url": "/assets/clubs/sg-eintracht-friesack.png"
         }
       ]
@@ -17596,6 +17615,18 @@
         },
         {
           "position": 7,
+          "team": "FSV Brück",
+          "played": 13,
+          "wins": 6,
+          "draws": 0,
+          "losses": 7,
+          "goals": "30:24",
+          "diff": "+6",
+          "points": 18,
+          "logo_url": "/assets/clubs/fsv-brueck.png"
+        },
+        {
+          "position": 8,
           "team": "FSV Grün-Weiß Niemegk",
           "played": 14,
           "wins": 5,
@@ -17607,7 +17638,7 @@
           "logo_url": "/assets/clubs/fsv-gruen-weiss-niemegk.png"
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "Caputher SV",
           "played": 11,
           "wins": 5,
@@ -17619,7 +17650,7 @@
           "logo_url": "/assets/clubs/caputher-sv.png"
         },
         {
-          "position": 9,
+          "position": 10,
           "team": "SV 05 Rehbrücke",
           "played": 14,
           "wins": 5,
@@ -17631,28 +17662,16 @@
           "logo_url": "/assets/clubs/sv-05-rehbruecke.png"
         },
         {
-          "position": 10,
+          "position": 11,
           "team": "SV Viktoria Potsdam II",
-          "played": 10,
+          "played": 11,
           "wins": 5,
           "draws": 1,
-          "losses": 4,
-          "goals": "29:20",
-          "diff": "+9",
+          "losses": 5,
+          "goals": "29:22",
+          "diff": "+7",
           "points": 16,
           "logo_url": "/assets/clubs/sv-viktoria-potsdam-ii.png"
-        },
-        {
-          "position": 11,
-          "team": "FSV Brück",
-          "played": 12,
-          "wins": 5,
-          "draws": 0,
-          "losses": 7,
-          "goals": "28:24",
-          "diff": "+4",
-          "points": 15,
-          "logo_url": "/assets/clubs/fsv-brueck.png"
         },
         {
           "position": 12,

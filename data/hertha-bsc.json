@@ -287,7 +287,13 @@
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006LVV0AG08LVUPGND5I",
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GN9V800001JVV0AG08LVUPGND5I",
       "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
-      "location_source": "https://www.fussball.de/spiel/hertha-bsc-sv-darmstadt-98/-/spiel/031BG6BGN4000000VS5489BUVUR5FS5A"
+      "location_source": "https://www.fussball.de/spiel/hertha-bsc-sv-darmstadt-98/-/spiel/031BG6BGN4000000VS5489BUVUR5FS5A",
+      "result": "1:1",
+      "halftime_result": "1:1",
+      "scorers": [
+        "6. Minute – Jn Dagur Thorsteinsson (Hertha BSC) – 1:0",
+        "44. Minute – Matondo-Merveille Papela (SV Darmstadt 98) – 1:1"
+      ]
     },
     {
       "id": "u21-890001137",
@@ -414,6 +420,20 @@
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006LVV0AG08LVUPGND5I",
       "location": "Sportpark Ronhof, Thomas Sommer, Laubenweg 60, 90765 Fürth",
       "location_source": "https://www.fussball.de/spiel/spvgg-greuther-fuerth-hertha-bsc/-/spiel/031BG6BQ04000000VS5489BUVUR5FS5A"
+    },
+    {
+      "id": "u21-890001220",
+      "date": "2027-03-07",
+      "time": "13:30",
+      "home": "Hertha BSC",
+      "away": "Holstein Kiel",
+      "competition": "2.Bundesliga 2026/27",
+      "source_url": "https://www.fussball.de/spiel/hertha-bsc-holstein-kiel/-/spiel/031BG6BQI8000000VS5489BUVUR5FS5A",
+      "match_number": "890001220",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006LVV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GN8JC000064VV0AG08LVUPGND5I",
+      "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
+      "location_source": "https://www.fussball.de/spiel/hertha-bsc-holstein-kiel/-/spiel/031BG6BQI8000000VS5489BUVUR5FS5A"
     }
   ]
 }
