@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:38:48.585250+01:00",
+  "generated_at": "2026-12-13T09:36:19.807158+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -1189,7 +1189,7 @@
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Preussen-Stadion+NR1%2C+Malteserstr.+24%2C+12249+Berlin",
           "is_home": true,
           "round": "",
-          "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/5248831/"
+          "ticket_url": ""
         },
         {
           "id": "u21-860002222",
@@ -7885,22 +7885,37 @@
         }
       ],
       "next_game": {
-        "id": "rl-20",
-        "matchday": 20,
-        "date": "2026-12-12",
-        "time": "13:00",
+        "id": "u21-860002222",
+        "matchday": null,
+        "date": "2027-01-17",
+        "time": "14:30",
+        "competition": "Landesfreundschaftsspiele",
+        "home": "Berlin Türkspor",
+        "away": "RSV Eintracht 1949",
+        "home_logo": "/assets/clubs/berlin-tuerkspor.png",
+        "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+        "location": "Heckerdamm NR1, Heckerdamm 204, 13627 Berlin",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Heckerdamm+NR1%2C+Heckerdamm+204%2C+13627+Berlin",
+        "is_home": false,
+        "round": "",
+        "ticket_url": ""
+      },
+      "next_home": {
+        "id": "rl-22",
+        "matchday": 22,
+        "date": "2027-02-21",
+        "time": "14:00",
         "competition": "Regionalliga",
         "home": "RSV Eintracht 1949",
-        "away": "FC Carl Zeiss Jena",
+        "away": "SV Babelsberg 03",
         "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "away_logo": "/assets/clubs/fc-carl-zeiss-jena.png",
+        "away_logo": "/assets/clubs/sv-babelsberg-03.png",
         "location": "Preussen-Stadion NR1, Malteserstr. 24, 12249 Berlin",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Preussen-Stadion+NR1%2C+Malteserstr.+24%2C+12249+Berlin",
         "is_home": true,
         "round": "",
-        "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/5248831/"
-      },
-      "next_home": null
+        "ticket_url": "https://rsv-eintracht.vereinsticket.de/herren/"
+      }
     },
     "u23": {
       "name": "RSV Eintracht – U23",
@@ -8150,8 +8165,26 @@
           "table_position": null
         },
         {
-          "id": "u23-610138052",
+          "id": "u23-610138047",
           "matchday": 6,
+          "date": "2026-10-04",
+          "time": "15:00",
+          "competition": "Kreisoberliga",
+          "home": "BSG Stahl Brandenburg U23",
+          "away": "RSV Eintracht 1949 U23",
+          "home_logo": "/assets/clubs/bsg-stahl-brandenburg-u23.png",
+          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "result": "13:00",
+          "halftime_result": "",
+          "scorers": [],
+          "location": "Stadion am Quenz, Kunstrasen, Thüringer Straße 251, 14770 Brandenburg an der Havel",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+am+Quenz%2C+Kunstrasen%2C+Th%C3%BCringer+Stra%C3%9Fe+251%2C+14770+Brandenburg+an+der+Havel",
+          "points": 5,
+          "table_position": 6
+        },
+        {
+          "id": "u23-610138052",
+          "matchday": 7,
           "date": "2026-10-11",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8172,7 +8205,7 @@
         },
         {
           "id": "u23-610138061",
-          "matchday": 7,
+          "matchday": 8,
           "date": "2026-10-18",
           "time": "15:00",
           "competition": "Kreisoberliga",
@@ -8195,7 +8228,7 @@
         },
         {
           "id": "u23-610138068",
-          "matchday": 8,
+          "matchday": 9,
           "date": "2026-10-25",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8221,7 +8254,7 @@
         },
         {
           "id": "u23-610138076",
-          "matchday": 9,
+          "matchday": 10,
           "date": "2026-11-01",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8244,7 +8277,7 @@
         },
         {
           "id": "u23-610138082",
-          "matchday": 10,
+          "matchday": 11,
           "date": "2026-11-08",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8291,7 +8324,7 @@
         },
         {
           "id": "u23-610138104",
-          "matchday": 12,
+          "matchday": 13,
           "date": "2026-11-22",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8313,7 +8346,7 @@
         },
         {
           "id": "u23-610138108",
-          "matchday": 13,
+          "matchday": 14,
           "date": "2026-11-29",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8339,7 +8372,7 @@
         },
         {
           "id": "u23-610138118",
-          "matchday": 14,
+          "matchday": 15,
           "date": "2026-12-06",
           "time": "15:30",
           "competition": "Kreisoberliga",
@@ -8551,8 +8584,25 @@
           "ticket_url": ""
         },
         {
-          "id": "u23-610138052",
+          "id": "u23-610138047",
           "matchday": 6,
+          "date": "2026-10-04",
+          "time": "15:00",
+          "competition": "Kreisoberliga",
+          "home": "BSG Stahl Brandenburg U23",
+          "away": "RSV Eintracht 1949 U23",
+          "home_logo": "/assets/clubs/bsg-stahl-brandenburg-u23.png",
+          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "result": "13:00",
+          "location": "Stadion am Quenz, Kunstrasen, Thüringer Straße 251, 14770 Brandenburg an der Havel",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+am+Quenz%2C+Kunstrasen%2C+Th%C3%BCringer+Stra%C3%9Fe+251%2C+14770+Brandenburg+an+der+Havel",
+          "is_home": false,
+          "round": "",
+          "ticket_url": ""
+        },
+        {
+          "id": "u23-610138052",
+          "matchday": 7,
           "date": "2026-10-11",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8569,7 +8619,7 @@
         },
         {
           "id": "u23-610138061",
-          "matchday": 7,
+          "matchday": 8,
           "date": "2026-10-18",
           "time": "15:00",
           "competition": "Kreisoberliga",
@@ -8586,7 +8636,7 @@
         },
         {
           "id": "u23-610138068",
-          "matchday": 8,
+          "matchday": 9,
           "date": "2026-10-25",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8603,7 +8653,7 @@
         },
         {
           "id": "u23-610138076",
-          "matchday": 9,
+          "matchday": 10,
           "date": "2026-11-01",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8620,7 +8670,7 @@
         },
         {
           "id": "u23-610138082",
-          "matchday": 10,
+          "matchday": 11,
           "date": "2026-11-08",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8654,7 +8704,7 @@
         },
         {
           "id": "u23-610138092",
-          "matchday": 11,
+          "matchday": 12,
           "date": "2026-11-15",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8671,7 +8721,7 @@
         },
         {
           "id": "u23-610138104",
-          "matchday": 12,
+          "matchday": 13,
           "date": "2026-11-22",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8688,7 +8738,7 @@
         },
         {
           "id": "u23-610138108",
-          "matchday": 13,
+          "matchday": 14,
           "date": "2026-11-29",
           "time": "14:00",
           "competition": "Kreisoberliga",
@@ -8705,7 +8755,7 @@
         },
         {
           "id": "u23-610138118",
-          "matchday": 14,
+          "matchday": 15,
           "date": "2026-12-06",
           "time": "15:30",
           "competition": "Kreisoberliga",
@@ -8716,23 +8766,6 @@
           "result": "0:5",
           "location": "Sportplatz Hellerfichten, Hauptplatz KR, Teltower Str., 14552 Michendorf",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Hellerfichten%2C+Hauptplatz+KR%2C+Teltower+Str.%2C+14552+Michendorf",
-          "is_home": false,
-          "round": "",
-          "ticket_url": ""
-        },
-        {
-          "id": "u23-610138047",
-          "matchday": 15,
-          "date": "2026-12-13",
-          "time": "13:00",
-          "competition": "Kreisoberliga",
-          "home": "BSG Stahl Brandenburg U23",
-          "away": "RSV Eintracht 1949 U23",
-          "home_logo": "/assets/clubs/bsg-stahl-brandenburg-u23.png",
-          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-          "result": "",
-          "location": "Stadion am Quenz, Kunstrasen, Thüringer Straße 251, 14770 Brandenburg an der Havel",
-          "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+am+Quenz%2C+Kunstrasen%2C+Th%C3%BCringer+Stra%C3%9Fe+251%2C+14770+Brandenburg+an+der+Havel",
           "is_home": false,
           "round": "",
           "ticket_url": ""
@@ -9953,6 +9986,31 @@
           "round": "6",
           "matches": [
             {
+              "id": "u23-610138047",
+              "date": "2026-10-04",
+              "time": "15:00",
+              "home": "BSG Stahl Brandenburg U23",
+              "away": "RSV Eintracht 1949 U23",
+              "result": "13:00",
+              "halftime_result": null,
+              "location": "Stadion am Quenz, Kunstrasen, Thüringer Straße 251, 14770 Brandenburg an der Havel",
+              "matchday": 6,
+              "team_fixture_id": "u23-610138047",
+              "home_logo": "/assets/clubs/bsg-stahl-brandenburg-u23.png",
+              "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
+            }
+          ],
+          "date": "2026-10-04",
+          "date_end": "2026-10-04"
+        },
+        {
+          "id": "league:Kreisoberliga:7",
+          "kind": "league",
+          "title": "Siebter Spieltag Kreisoberliga",
+          "competition": "Kreisoberliga",
+          "round": "7",
+          "matches": [
+            {
               "id": "u23-610138052",
               "date": "2026-10-11",
               "time": "14:00",
@@ -9961,7 +10019,7 @@
               "result": "1:1",
               "halftime_result": "1:0",
               "location": "Sportplatz Heinrich-Zille-Straße, Platz 1, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
-              "matchday": 6,
+              "matchday": 7,
               "team_fixture_id": "u23-610138052",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
               "away_logo": "/assets/clubs/sv-dallgow-47.png"
@@ -9971,11 +10029,11 @@
           "date_end": "2026-10-11"
         },
         {
-          "id": "league:Kreisoberliga:7",
+          "id": "league:Kreisoberliga:8",
           "kind": "league",
-          "title": "Siebter Spieltag Kreisoberliga",
+          "title": "Achter Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "7",
+          "round": "8",
           "matches": [
             {
               "id": "u23-610138061",
@@ -9986,7 +10044,7 @@
               "result": "2:2",
               "halftime_result": "1:1",
               "location": "Rudolf-Harbig-Stadion, Am Schillerpark 3, 14662 Friesack",
-              "matchday": 7,
+              "matchday": 8,
               "team_fixture_id": "u23-610138061",
               "home_logo": "/assets/clubs/sg-eintracht-friesack.png",
               "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
@@ -9996,11 +10054,11 @@
           "date_end": "2026-10-18"
         },
         {
-          "id": "league:Kreisoberliga:8",
+          "id": "league:Kreisoberliga:9",
           "kind": "league",
-          "title": "Achter Spieltag Kreisoberliga",
+          "title": "Neunter Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "8",
+          "round": "9",
           "matches": [
             {
               "id": "u23-610138068",
@@ -10011,7 +10069,7 @@
               "result": "4:3",
               "halftime_result": "3:3",
               "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
-              "matchday": 8,
+              "matchday": 9,
               "team_fixture_id": "u23-610138068",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
               "away_logo": "/assets/clubs/fsv-babelsberg-74-ii.png"
@@ -10021,11 +10079,11 @@
           "date_end": "2026-10-25"
         },
         {
-          "id": "league:Kreisoberliga:9",
+          "id": "league:Kreisoberliga:10",
           "kind": "league",
-          "title": "Neunter Spieltag Kreisoberliga",
+          "title": "Zehnter Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "9",
+          "round": "10",
           "matches": [
             {
               "id": "u23-610138076",
@@ -10036,7 +10094,7 @@
               "result": "3:1",
               "halftime_result": "2:0",
               "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
-              "matchday": 9,
+              "matchday": 10,
               "team_fixture_id": "u23-610138076",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
               "away_logo": "/assets/clubs/united-teltow-fc.png"
@@ -10046,11 +10104,11 @@
           "date_end": "2026-11-01"
         },
         {
-          "id": "league:Kreisoberliga:10",
+          "id": "league:Kreisoberliga:11",
           "kind": "league",
-          "title": "Zehnter Spieltag Kreisoberliga",
+          "title": "11. Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "10",
+          "round": "11",
           "matches": [
             {
               "id": "u23-610138082",
@@ -10061,7 +10119,7 @@
               "result": "3:2",
               "halftime_result": "2:2",
               "location": "Sportplatz Bredow, Oranienburger Str. 10b, 14656 Brieselang",
-              "matchday": 10,
+              "matchday": 11,
               "team_fixture_id": "u23-610138082",
               "home_logo": "/assets/clubs/bredower-sv.png",
               "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
@@ -10203,11 +10261,11 @@
           "date_end": "2026-11-15"
         },
         {
-          "id": "league:Kreisoberliga:11",
+          "id": "league:Kreisoberliga:12",
           "kind": "league",
-          "title": "11. Spieltag Kreisoberliga",
+          "title": "12. Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "11",
+          "round": "12",
           "matches": [
             {
               "id": "u23-610138092",
@@ -10217,7 +10275,7 @@
               "away": "FSV 95 Ketzin/​Falkenrehde",
               "result": null,
               "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
-              "matchday": 11,
+              "matchday": 12,
               "team_fixture_id": "u23-610138092",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
               "away_logo": "/assets/clubs/fsv-95-ketzin-falkenrehde.png"
@@ -10227,11 +10285,11 @@
           "date_end": "2026-11-15"
         },
         {
-          "id": "league:Kreisoberliga:12",
+          "id": "league:Kreisoberliga:13",
           "kind": "league",
-          "title": "12. Spieltag Kreisoberliga",
+          "title": "13. Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "12",
+          "round": "13",
           "matches": [
             {
               "id": "u23-610138104",
@@ -10242,7 +10300,7 @@
               "result": "3:0",
               "halftime_result": "1:0",
               "location": "Sportplatz Pessin, Straße der Jugend 26, 14641 Pessin",
-              "matchday": 12,
+              "matchday": 13,
               "team_fixture_id": "u23-610138104",
               "home_logo": "/assets/clubs/sg-blau-weiss-pessin.png",
               "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
@@ -10252,11 +10310,11 @@
           "date_end": "2026-11-22"
         },
         {
-          "id": "league:Kreisoberliga:13",
+          "id": "league:Kreisoberliga:14",
           "kind": "league",
-          "title": "13. Spieltag Kreisoberliga",
+          "title": "14. Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "13",
+          "round": "14",
           "matches": [
             {
               "id": "u23-610138108",
@@ -10267,7 +10325,7 @@
               "result": "5:2",
               "halftime_result": "4:1",
               "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
-              "matchday": 13,
+              "matchday": 14,
               "team_fixture_id": "u23-610138108",
               "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
               "away_logo": "/assets/clubs/brandenburger-sc-sued-05-ii.png"
@@ -10277,11 +10335,11 @@
           "date_end": "2026-11-29"
         },
         {
-          "id": "league:Kreisoberliga:14",
+          "id": "league:Kreisoberliga:15",
           "kind": "league",
-          "title": "14. Spieltag Kreisoberliga",
+          "title": "15. Spieltag Kreisoberliga",
           "competition": "Kreisoberliga",
-          "round": "14",
+          "round": "15",
           "matches": [
             {
               "id": "u23-610138118",
@@ -10292,7 +10350,7 @@
               "result": "0:5",
               "halftime_result": "0:2",
               "location": "Sportplatz Hellerfichten, Hauptplatz KR, Teltower Str., 14552 Michendorf",
-              "matchday": 14,
+              "matchday": 15,
               "team_fixture_id": "u23-610138118",
               "home_logo": "/assets/clubs/sg-michendorf-ii.png",
               "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
@@ -10300,30 +10358,6 @@
           ],
           "date": "2026-12-06",
           "date_end": "2026-12-06"
-        },
-        {
-          "id": "league:Kreisoberliga:15",
-          "kind": "league",
-          "title": "15. Spieltag Kreisoberliga",
-          "competition": "Kreisoberliga",
-          "round": "15",
-          "matches": [
-            {
-              "id": "u23-610138047",
-              "date": "2026-12-13",
-              "time": "13:00",
-              "home": "BSG Stahl Brandenburg U23",
-              "away": "RSV Eintracht 1949 U23",
-              "result": null,
-              "location": "Stadion am Quenz, Kunstrasen, Thüringer Straße 251, 14770 Brandenburg an der Havel",
-              "matchday": 15,
-              "team_fixture_id": "u23-610138047",
-              "home_logo": "/assets/clubs/bsg-stahl-brandenburg-u23.png",
-              "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
-            }
-          ],
-          "date": "2026-12-13",
-          "date_end": "2026-12-13"
         },
         {
           "id": "game:u23-810005217",
@@ -10710,22 +10744,6 @@
         }
       ],
       "next_game": {
-        "id": "u23-610138047",
-        "matchday": 15,
-        "date": "2026-12-13",
-        "time": "13:00",
-        "competition": "Kreisoberliga",
-        "home": "BSG Stahl Brandenburg U23",
-        "away": "RSV Eintracht 1949 U23",
-        "home_logo": "/assets/clubs/bsg-stahl-brandenburg-u23.png",
-        "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "location": "Stadion am Quenz, Kunstrasen, Thüringer Straße 251, 14770 Brandenburg an der Havel",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+am+Quenz%2C+Kunstrasen%2C+Th%C3%BCringer+Stra%C3%9Fe+251%2C+14770+Brandenburg+an+der+Havel",
-        "is_home": false,
-        "round": "",
-        "ticket_url": ""
-      },
-      "next_home": {
         "id": "u23-810005217",
         "matchday": null,
         "date": "2027-01-23",
@@ -10740,7 +10758,8 @@
         "is_home": true,
         "round": "",
         "ticket_url": ""
-      }
+      },
+      "next_home": null
     },
     "u21": {
       "name": "RSV Eintracht – U21",
@@ -17337,7 +17356,7 @@
     },
     "u23": {
       "competition": "Kreisoberliga",
-      "updated_at": "Offizielle Tabelle · Stand: 12.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 13.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u23-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBRREG000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17537,7 +17556,7 @@
     },
     "u21": {
       "competition": "Kreisliga",
-      "updated_at": "Offizielle Tabelle · Stand: 12.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 13.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u21-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIDHKSO000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17737,7 +17756,7 @@
     },
     "u19": {
       "competition": "Regionalliga",
-      "updated_at": "Offizielle Tabelle · Stand: 12.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 13.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u19-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBBD8K000000VTVG0001VTR8C1K7",
       "rows": [
