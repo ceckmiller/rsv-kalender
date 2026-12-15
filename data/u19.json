@@ -507,6 +507,19 @@
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBM800002OVV0AG08LVUPGND5I"
     },
     {
+      "id": "u19-690002068",
+      "date": "2027-01-31",
+      "time": "13:00",
+      "home": "RSV Eintracht 1949 U19",
+      "away": "VfB Germania Halberstadt A1",
+      "competition": "Regionalfreundschaftsspiele 2026/27",
+      "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+      "source_url": "https://www.fussball.de/spiel/rsv-eintracht-1949-u19-vfb-germania-halberstadt-a1/-/spiel/0330SS9CAG000000VS5489BUVVBS2TP8",
+      "match_number": "690002068",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNC2S00004HVV0AG08LVUPGND5I"
+    },
+    {
       "id": "u19-690002048",
       "date": "2027-02-07",
       "time": "12:00",
