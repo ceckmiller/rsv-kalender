@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:19:58.266434+01:00",
+  "generated_at": "2026-12-19T00:43:29.910031+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -8788,6 +8788,23 @@
           "ticket_url": ""
         },
         {
+          "id": "u23-810005239",
+          "matchday": null,
+          "date": "2027-01-30",
+          "time": "12:00",
+          "competition": "Kreisfreundschaftsspiele",
+          "home": "RSV Eintracht 1949 U23",
+          "away": "FC Stern Marienfelde II",
+          "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "away_logo": "/assets/clubs/fc-stern-marienfelde-ii.png",
+          "result": "",
+          "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
+          "is_home": true,
+          "round": "",
+          "ticket_url": ""
+        },
+        {
           "id": "u23-610138124",
           "matchday": 16,
           "date": "2027-02-21",
@@ -10381,6 +10398,29 @@
           ],
           "date": "2027-01-23",
           "date_end": "2027-01-23"
+        },
+        {
+          "id": "game:u23-810005239",
+          "kind": "game",
+          "title": "Kreisfreundschaftsspiele",
+          "competition": "Kreisfreundschaftsspiele",
+          "matches": [
+            {
+              "id": "u23-810005239",
+              "date": "2027-01-30",
+              "time": "12:00",
+              "home": "RSV Eintracht 1949 U23",
+              "away": "FC Stern Marienfelde II",
+              "result": null,
+              "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+              "matchday": null,
+              "team_fixture_id": "u23-810005239",
+              "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+              "away_logo": "/assets/clubs/fc-stern-marienfelde-ii.png"
+            }
+          ],
+          "date": "2027-01-30",
+          "date_end": "2027-01-30"
         },
         {
           "id": "league:Kreisoberliga:16",
@@ -17411,7 +17451,7 @@
     },
     "u23": {
       "competition": "Kreisoberliga",
-      "updated_at": "Offizielle Tabelle · Stand: 18.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 19.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u23-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBRREG000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17611,7 +17651,7 @@
     },
     "u21": {
       "competition": "Kreisliga",
-      "updated_at": "Offizielle Tabelle · Stand: 18.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 19.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u21-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIDHKSO000000VTVG0001VTR8C1K7",
       "rows": [
@@ -17811,7 +17851,7 @@
     },
     "u19": {
       "competition": "Regionalliga",
-      "updated_at": "Offizielle Tabelle · Stand: 18.12.2026",
+      "updated_at": "Offizielle Tabelle · Stand: 19.12.2026",
       "source": "fussball.de",
       "source_url": "https://www.fussball.de/mannschaft/rsv-eintracht-1949-u19-rsv-eintracht-1949-brandenburg/-/saison/2627/team-id/011MIBBD8K000000VTVG0001VTR8C1K7",
       "rows": [
