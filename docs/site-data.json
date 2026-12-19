@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:56:55.390734+01:00",
+  "generated_at": "2026-12-19T20:51:58.501367+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -16452,18 +16452,18 @@
               "source_url": "https://www.fussball.de/spiel/brandenburger-sc-sued-sv-babelsberg-03-u19/-/spiel/032K4N9CL8000000VS5489BTVSIO88SN"
             },
             {
-              "id": "cup-werderaner-fc-viktoria-1920",
+              "id": "cup-bsg-stahl-brandenburg-u19-werderaner-fc-viktoria-1920",
               "date": "2027-03-21",
               "time": "10:30",
-              "home": "Gewinner aus BSG Stahl Brandenburg gegen BSC Preußen 07 Blankenfelde-Mahlow (PH)",
+              "home": "BSG Stahl Brandenburg",
               "away": "Werderaner FC Viktoria 1920",
               "result": null,
               "location": "",
               "matchday": null,
               "competition": "Landespokal Brandenburg 2026/27",
-              "home_logo": "/assets/clubs/gewinner-aus-bsg-stahl-brandenburg-gegen-bsc-preussen-07-blankenfelde-mahlow-ph.png",
+              "home_logo": "/assets/clubs/bsg-stahl-brandenburg.png",
               "away_logo": "/assets/clubs/werderaner-fc-viktoria-1920.png",
-              "source_url": "https://www.fussball.de/spiel/werderaner-fc-viktoria-1920/-/spiel/032K4N9CN8000000VS5489BTVSIO88SN"
+              "source_url": "https://www.fussball.de/spiel/bsg-stahl-brandenburg-u19-werderaner-fc-viktoria-1920/-/spiel/032K4N9CN8000000VS5489BTVSIO88SN"
             }
           ],
           "date": "2027-03-17",
