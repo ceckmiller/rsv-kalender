@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:43:29.910031+01:00",
+  "generated_at": "2026-12-19T16:56:55.390734+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -16012,7 +16012,8 @@
               "time": "13:00",
               "home": "BSG Stahl Brandenburg",
               "away": "BSC Preußen 07 Blankenfelde-Mahlow",
-              "result": null,
+              "result": "2:1",
+              "halftime_result": null,
               "location": "",
               "matchday": null,
               "competition": "Landespokal Brandenburg 2026/27",
@@ -16998,7 +16999,7 @@
           "away": "Hertha BSC",
           "home_logo": "/assets/clubs/fc-st-pauli.png",
           "away_logo": "/assets/clubs/hertha-bsc.png",
-          "result": "",
+          "result": "1:4",
           "location": "Millerntor-Stadion, Harald-Stender-Platz 1, 20359 Hamburg",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Millerntor-Stadion%2C+Harald-Stender-Platz+1%2C+20359+Hamburg",
           "is_home": false,
@@ -17160,19 +17161,19 @@
         }
       ],
       "next_game": {
-        "id": "u21-890001137",
-        "matchday": 12,
-        "date": "2026-12-19",
-        "time": "13:00",
+        "id": "u21-890001146",
+        "matchday": 13,
+        "date": "2027-01-16",
+        "time": "20:30",
         "competition": "2.Bundesliga",
-        "home": "FC St. Pauli",
-        "away": "Hertha BSC",
-        "home_logo": "/assets/clubs/fc-st-pauli.png",
-        "away_logo": "/assets/clubs/hertha-bsc.png",
+        "home": "Hertha BSC",
+        "away": "1. FC Nürnberg",
+        "home_logo": "/assets/clubs/hertha-bsc.png",
+        "away_logo": "/assets/clubs/1-fc-nuernberg.png",
         "result": "",
-        "location": "Millerntor-Stadion, Harald-Stender-Platz 1, 20359 Hamburg",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Millerntor-Stadion%2C+Harald-Stender-Platz+1%2C+20359+Hamburg",
-        "is_home": false,
+        "location": "Olympiastadion, Olympischer Platz 3, 14053 Berlin",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Olympiastadion%2C+Olympischer+Platz+3%2C+14053+Berlin",
+        "is_home": true,
         "round": "",
         "ticket_url": ""
       }
