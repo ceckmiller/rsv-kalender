@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:04:18.365247+01:00",
+  "generated_at": "2026-12-20T15:32:30.368140+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -14278,6 +14278,24 @@
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Ernst-Reuter-Sportf.+KR1%2C+Onkel-Tom-Str.+40%2C+14169+Berlin",
           "points": null,
           "table_position": null
+        },
+        {
+          "id": "u19-880001388",
+          "matchday": null,
+          "date": "2026-12-20",
+          "time": "12:30",
+          "competition": "Freundschaftsspiele",
+          "home": "Viktoria Berlin (U17)",
+          "away": "RSV Eintracht 1949 U19",
+          "home_logo": "/assets/clubs/viktoria-berlin-u17.png",
+          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "result": "1:4",
+          "halftime_result": "0:2",
+          "scorers": [],
+          "location": "Stadion Lichterfelde KR2, Ostpreußendamm 3-17, 12207 Berlin",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+Lichterfelde+KR2%2C+Ostpreu%C3%9Fendamm+3-17%2C+12207+Berlin",
+          "points": null,
+          "table_position": null
         }
       ],
       "fixtures": [
@@ -14665,7 +14683,7 @@
           "away": "RSV Eintracht 1949 U19",
           "home_logo": "/assets/clubs/viktoria-berlin-u17.png",
           "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-          "result": "",
+          "result": "1:4",
           "location": "Stadion Lichterfelde KR2, Ostpreußendamm 3-17, 12207 Berlin",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+Lichterfelde+KR2%2C+Ostpreu%C3%9Fendamm+3-17%2C+12207+Berlin",
           "is_home": false,
@@ -16157,7 +16175,8 @@
               "time": "12:30",
               "home": "Viktoria Berlin (U17)",
               "away": "RSV Eintracht 1949 U19",
-              "result": null,
+              "result": "1:4",
+              "halftime_result": "0:2",
               "location": "Stadion Lichterfelde KR2, Ostpreußendamm 3-17, 12207 Berlin",
               "matchday": null,
               "team_fixture_id": "u19-880001388",
@@ -16711,22 +16730,6 @@
         }
       ],
       "next_game": {
-        "id": "u19-880001388",
-        "matchday": null,
-        "date": "2026-12-20",
-        "time": "12:30",
-        "competition": "Freundschaftsspiele",
-        "home": "Viktoria Berlin (U17)",
-        "away": "RSV Eintracht 1949 U19",
-        "home_logo": "/assets/clubs/viktoria-berlin-u17.png",
-        "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "location": "Stadion Lichterfelde KR2, Ostpreußendamm 3-17, 12207 Berlin",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Stadion+Lichterfelde+KR2%2C+Ostpreu%C3%9Fendamm+3-17%2C+12207+Berlin",
-        "is_home": false,
-        "round": "",
-        "ticket_url": ""
-      },
-      "next_home": {
         "id": "u19-690002067",
         "matchday": null,
         "date": "2027-01-17",
@@ -16741,7 +16744,8 @@
         "is_home": true,
         "round": "",
         "ticket_url": ""
-      }
+      },
+      "next_home": null
     }
   },
   "calendar_teams": {

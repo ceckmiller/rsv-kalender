@@ -465,7 +465,9 @@
       "source_url": "https://www.fussball.de/spiel/viktoria-berlin-u17-rsv-eintracht-1949-u19/-/spiel/032VBN6EBS000000VS5489BTVV2QLM6T",
       "match_number": "880001388",
       "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00003IVV0AG08LVUPGND5I",
-      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I"
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "result": "1:4",
+      "halftime_result": "0:2"
     },
     {
       "id": "u19-690002067",
