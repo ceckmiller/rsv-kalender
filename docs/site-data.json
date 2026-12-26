@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:21:24.646085+01:00",
+  "generated_at": "2026-12-26T13:24:33.702621+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -14691,6 +14691,23 @@
           "ticket_url": ""
         },
         {
+          "id": "u19-690002072",
+          "matchday": null,
+          "date": "2027-01-09",
+          "time": "12:00",
+          "competition": "Regionalfreundschaftsspiele",
+          "home": "RSV Eintracht 1949 U19",
+          "away": "SV Tasmania Berlin",
+          "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "away_logo": "/assets/clubs/sv-tasmania-berlin.png",
+          "result": "",
+          "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
+          "is_home": true,
+          "round": "",
+          "ticket_url": ""
+        },
+        {
           "id": "u19-690002071",
           "matchday": null,
           "date": "2027-01-16",
@@ -16205,6 +16222,29 @@
           "date_end": "2026-12-20"
         },
         {
+          "id": "game:u19-690002072",
+          "kind": "game",
+          "title": "Regionalfreundschaftsspiele",
+          "competition": "Regionalfreundschaftsspiele",
+          "matches": [
+            {
+              "id": "u19-690002072",
+              "date": "2027-01-09",
+              "time": "12:00",
+              "home": "RSV Eintracht 1949 U19",
+              "away": "SV Tasmania Berlin",
+              "result": null,
+              "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+              "matchday": null,
+              "team_fixture_id": "u19-690002072",
+              "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+              "away_logo": "/assets/clubs/sv-tasmania-berlin.png"
+            }
+          ],
+          "date": "2027-01-09",
+          "date_end": "2027-01-09"
+        },
+        {
           "id": "game:u19-690002071",
           "kind": "game",
           "title": "Regionalfreundschaftsspiele",
@@ -16770,15 +16810,15 @@
         }
       ],
       "next_game": {
-        "id": "u19-690002071",
+        "id": "u19-690002072",
         "matchday": null,
-        "date": "2027-01-16",
+        "date": "2027-01-09",
         "time": "12:00",
         "competition": "Regionalfreundschaftsspiele",
         "home": "RSV Eintracht 1949 U19",
-        "away": "Viktoria Berlin II (U23)",
+        "away": "SV Tasmania Berlin",
         "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "away_logo": "/assets/clubs/viktoria-berlin-ii-u23.png",
+        "away_logo": "/assets/clubs/sv-tasmania-berlin.png",
         "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
         "is_home": true,

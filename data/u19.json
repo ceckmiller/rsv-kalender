@@ -470,6 +470,19 @@
       "halftime_result": "0:2"
     },
     {
+      "id": "u19-690002072",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "home": "RSV Eintracht 1949 U19",
+      "away": "SV Tasmania Berlin",
+      "competition": "Regionalfreundschaftsspiele 2026/27",
+      "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+      "source_url": "https://www.fussball.de/spiel/rsv-eintracht-1949-u19-sv-tasmania-berlin/-/spiel/0334FCPDDS000000VS5489BTVUE3G84H",
+      "match_number": "690002072",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNCAC00006DVV0AG08LVUPGND5I"
+    },
+    {
       "id": "u19-690002071",
       "date": "2027-01-16",
       "time": "12:00",
