@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:22:03.102132+01:00",
+  "generated_at": "2026-12-28T11:22:32.151173+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -1188,6 +1188,23 @@
           "location": "Preussen-Stadion NR1, Malteserstr. 24, 12249 Berlin",
           "maps_url": "https://www.google.com/maps/search/?api=1&query=Preussen-Stadion+NR1%2C+Malteserstr.+24%2C+12249+Berlin",
           "is_home": true,
+          "round": "",
+          "ticket_url": ""
+        },
+        {
+          "id": "u21-690001210",
+          "matchday": null,
+          "date": "2027-01-16",
+          "time": "11:00",
+          "competition": "Regionalfreundschaftsspiele",
+          "home": "Berliner AK 07",
+          "away": "RSV Eintracht 1949",
+          "home_logo": "/assets/clubs/berliner-ak-07.png",
+          "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "result": "",
+          "location": "",
+          "maps_url": "",
+          "is_home": false,
           "round": "",
           "ticket_url": ""
         },
@@ -5719,6 +5736,29 @@
           "date_end": "2026-12-12"
         },
         {
+          "id": "game:u21-690001210",
+          "kind": "game",
+          "title": "Regionalfreundschaftsspiele",
+          "competition": "Regionalfreundschaftsspiele",
+          "matches": [
+            {
+              "id": "u21-690001210",
+              "date": "2027-01-16",
+              "time": "11:00",
+              "home": "Berliner AK 07",
+              "away": "RSV Eintracht 1949",
+              "result": null,
+              "location": "",
+              "matchday": null,
+              "team_fixture_id": "u21-690001210",
+              "home_logo": "/assets/clubs/berliner-ak-07.png",
+              "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
+            }
+          ],
+          "date": "2027-01-16",
+          "date_end": "2027-01-16"
+        },
+        {
           "id": "game:u21-860002222",
           "kind": "game",
           "title": "Landesfreundschaftsspiele",
@@ -7885,17 +7925,17 @@
         }
       ],
       "next_game": {
-        "id": "u21-860002222",
+        "id": "u21-690001210",
         "matchday": null,
-        "date": "2027-01-17",
-        "time": "14:30",
-        "competition": "Landesfreundschaftsspiele",
-        "home": "Berlin Türkspor",
+        "date": "2027-01-16",
+        "time": "11:00",
+        "competition": "Regionalfreundschaftsspiele",
+        "home": "Berliner AK 07",
         "away": "RSV Eintracht 1949",
-        "home_logo": "/assets/clubs/berlin-tuerkspor.png",
+        "home_logo": "/assets/clubs/berliner-ak-07.png",
         "away_logo": "/assets/clubs/rsv-eintracht-1949.png",
-        "location": "Heckerdamm NR1, Heckerdamm 204, 13627 Berlin",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Heckerdamm+NR1%2C+Heckerdamm+204%2C+13627+Berlin",
+        "location": "",
+        "maps_url": "",
         "is_home": false,
         "round": "",
         "ticket_url": ""
