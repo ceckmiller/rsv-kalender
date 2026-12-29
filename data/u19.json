@@ -602,6 +602,19 @@
       "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBRC00004GVV0AG08LVUPGND5I"
     },
     {
+      "id": "u19-690002073",
+      "date": "2027-03-06",
+      "time": "12:00",
+      "home": "RSV Eintracht 1949 U19",
+      "away": "SG Bornim",
+      "competition": "Regionalfreundschaftsspiele 2026/27",
+      "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+      "source_url": "https://www.fussball.de/spiel/rsv-eintracht-1949-u19-sg-bornim/-/spiel/0335FDNQR4000000VS5489BUVVI69V28",
+      "match_number": "690002073",
+      "home_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL0000087VV0AG08LVUPGND5I",
+      "away_logo": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GNBL000007LVV0AG08LVUPGND5I"
+    },
+    {
       "id": "u19-690007102",
       "date": "2027-03-06",
       "time": "13:00",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:21:42.257681+01:00",
+  "generated_at": "2026-12-29T16:22:31.246928+01:00",
   "teams": {
     "regionalliga": {
       "name": "RSV Eintracht Herren",
@@ -14901,6 +14901,23 @@
           "ticket_url": ""
         },
         {
+          "id": "u19-690002073",
+          "matchday": null,
+          "date": "2027-03-06",
+          "time": "12:00",
+          "competition": "Regionalfreundschaftsspiele",
+          "home": "RSV Eintracht 1949 U19",
+          "away": "SG Bornim",
+          "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+          "away_logo": "/assets/clubs/sg-bornim.png",
+          "result": "",
+          "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+          "maps_url": "https://www.google.com/maps/search/?api=1&query=Sportplatz+Heinrich-Zille-Str.%2C+KR%2C+Heinrich-Zille-Str.+32%2C+14532+Stahnsdorf",
+          "is_home": true,
+          "round": "",
+          "ticket_url": ""
+        },
+        {
           "id": "u19-690007102",
           "matchday": 15,
           "date": "2027-03-06",
@@ -16511,6 +16528,29 @@
               "team_fixture_id": "u19-690007102",
               "home_logo": "/assets/clubs/bfc-dynamo-u19-aufsteiger-dfb-nachwuchsliga.png",
               "away_logo": "/assets/clubs/rsv-eintracht-1949.png"
+            }
+          ],
+          "date": "2027-03-06",
+          "date_end": "2027-03-06"
+        },
+        {
+          "id": "game:u19-690002073",
+          "kind": "game",
+          "title": "Regionalfreundschaftsspiele",
+          "competition": "Regionalfreundschaftsspiele",
+          "matches": [
+            {
+              "id": "u19-690002073",
+              "date": "2027-03-06",
+              "time": "12:00",
+              "home": "RSV Eintracht 1949 U19",
+              "away": "SG Bornim",
+              "result": null,
+              "location": "Sportplatz Heinrich-Zille-Str., KR, Heinrich-Zille-Str. 32, 14532 Stahnsdorf",
+              "matchday": null,
+              "team_fixture_id": "u19-690002073",
+              "home_logo": "/assets/clubs/rsv-eintracht-1949.png",
+              "away_logo": "/assets/clubs/sg-bornim.png"
             }
           ],
           "date": "2027-03-06",
